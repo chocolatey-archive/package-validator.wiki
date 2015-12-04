@@ -4,7 +4,7 @@
 * [[Install Script Named Correctly (script)|InstallScriptNamedCorrectly]]
 
 ## Guidelines
-* [[Description Character Count Minimum 30 (nuspec)|nuspec/DescriptionCharacterCountMinimum]]
+* [[Description Character Count Minimum 30 (nuspec)|DescriptionCharacterCountMinimum]]
 * [[IconUrl Missing (nuspec)|IconUrlMissing]]
 
 
