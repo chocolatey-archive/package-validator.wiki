@@ -1,1 +1,1 @@
-adf
+https://git.io/chocolatey/copyrightcharacterminimum
