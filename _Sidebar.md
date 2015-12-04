@@ -1,10 +1,10 @@
 ## Requirements
-* [[Copyright Word Count Minimum 4 (nuspec)|CopyrightWordCountMinimum]]
+* [[Copyright Character Count Minimum 4 (nuspec)|CopyrightCharacterCountMinimum]]
 * [[Description Not Empty (nuspec)|DescriptionNotEmpty]]
 * [[Install Script Named Correctly (script)|InstallScriptNamedCorrectly]]
 
 ## Guidelines
-* [[Description Word Count Minimum 30 (nuspec)|DescriptionWordCountMinimum]]
+* [[Description Character Count Minimum 30 (nuspec)|DescriptionCharacterCountMinimum]]
 * [[IconUrl Missing (nuspec)|IconUrlMissing]]
 
 
