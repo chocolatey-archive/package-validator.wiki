@@ -46,3 +46,4 @@ Always push the ***exact same*** version of the package during review! Package v
 * [[Binaries Included (package)|BinariesIncluded]]
 * [[Id Contains "." (package)|PackageIdUsesDots]]
 * [[Chocolatey Dependency (package)|ChocolateyDependency]]
+* [[Usage of WScript (script)|UsageOfWScript]]
