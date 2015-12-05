@@ -42,6 +42,7 @@ Here you will find a collection of more information and resources for when thing
 
 ## Suggestions
 * [[Nuspec Enhancements Missing (nuspec)|NuspecEnhancementsMissing]]
+* [[Use PNG or SVG for package icons | UsePngOrSvgForPackageIcons]]
 
 ## Notes
 * [[Binaries Included (package)|BinariesIncluded]]
