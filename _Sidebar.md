@@ -1,4 +1,5 @@
-**Remember!!** - Always push the same ***exact same*** version of the package during review.
+###Remember!!
+Always push the same ***exact same*** version of the package during review!
 
 ## Requirements
 * [[Copyright Character Count Below 4 (nuspec)|CopyrightCharacterCountMinimum]]
