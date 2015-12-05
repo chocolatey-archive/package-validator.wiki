@@ -39,6 +39,7 @@ Here you will find a collection of more information and resources for when thing
 * [[Tags Missing (nuspec)|TagsNotEmpty]]
 * [[Title Missing (nuspec)|TitleNotEmpty]]
 * [[Title Matches Id (nuspec)|TitleNotSameAsPackageId]]
+* [[Admin Tag should be used when using Admin Helper Functions (script)|AdminTagShouldBeUsedWhenUsingAdminHelper]]
 
 ## Suggestions
 * [[Nuspec Enhancements Missing (nuspec)|NuspecEnhancementsMissing]]
