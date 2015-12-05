@@ -45,3 +45,4 @@ Always push the ***exact same*** version of the package during review! Package v
 ## Notes
 * [[Binaries Included (package)|BinariesIncluded]]
 * [[Id Contains "." (package)|PackageIdUsesDots]]
+* [[Chocolatey Dependency (package)|ChocolateyDependency]]
