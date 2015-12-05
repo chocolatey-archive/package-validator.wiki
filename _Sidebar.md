@@ -41,7 +41,8 @@ Always push the ***exact same*** version of the package during review! Package v
 
 ## Suggestions
 * [[Nuspec Enhancements Missing (nuspec)|NuspecEnhancementsMissing]]
-* [[Use PNG or SVG for package icons | UsePngOrSvgForPackageIcons]]
+* [[Use PNG or SVG for package icons (nuspec) | UsePngOrSvgForPackageIcons]]
+* [[Don't Use Get-WmiObject For Finding Installed Packages (script)|DontUseGetWmiObjectForFindingInstalledPackages]]
 
 ## Notes
 * [[Binaries Included (package)|BinariesIncluded]]
