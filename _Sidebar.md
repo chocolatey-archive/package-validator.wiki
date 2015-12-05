@@ -40,6 +40,7 @@ Always push the ***exact same*** version of the package during review! Package v
 
 ## Suggestions
 * [[Nuspec Enhancements Missing (nuspec)|NuspecEnhancementsMissing]]
+* [[Use PNG or SVG for package icons | UsePngOrSvgForPackageIcons]]
 
 ## Notes
 * [[Binaries Included (package)|BinariesIncluded]]
