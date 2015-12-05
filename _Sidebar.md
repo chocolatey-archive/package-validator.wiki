@@ -1,5 +1,5 @@
 ###Remember!!
-Always push the same ***exact same*** version of the package during review!
+Always push the ***exact same*** version of the package during review! Packages are not immutable until approved.
 
 ## Requirements
 * [[Copyright Character Count Below 4 (nuspec)|CopyrightCharacterCountMinimum]]
