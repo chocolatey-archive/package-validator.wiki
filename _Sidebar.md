@@ -1,20 +1,43 @@
 ## Requirements
-* [[Copyright Character Count Minimum 4 (nuspec)|CopyrightCharacterCountMinimum]]
-* [[Description is Empty (nuspec)|DescriptionNotEmpty]]
+* [[Copyright Character Count Below 4 (nuspec)|CopyrightCharacterCountMinimum]]
+* [[Description Missing (nuspec)|DescriptionNotEmpty]]
 * [[Install Script Named Incorrectly (script)|InstallScriptNamedCorrectly]]
+* [[Do Not Package Internal Files (package)|PackageInternalFilesAreNotPackaged]]
+* [[License Url Missing / License Acceptance is True (nuspec)|LicenseUrlMissingWhenLicenseAcceptanceTrue]]
+* [[Portable Package Uses Program Files (script)|PortablePackageScriptsDoNotUseProgramFiles]]
+* [[ProjectUrl Missing (nuspec)|ProjectUrl]]
+* [[Script Contains Choco Commands (script)|ScriptsDoNotContainChocoCommands]]
+* [[Script Imports Chocolatey Module (script)|ScriptsDoNotContainImportOfChocolateyModule]]
+* [[Script Uses Internal Variables (script)|ScriptsDoNotContainInternalVariables]]
+* [[Source Control Files Are Packaged (package)|SourceControlInternalFilesAreNotPackaged]]
+* [[Tags Have Commas (nuspec)|TagsAreSpaceSeparated]]
+* [[Tags Contain Chocolatey (nuspec)|TagsDoNotContainChocolatey]]
+* [[Uninstall Script Named Incorrectly (script)|UninstallAutomationScriptNamedCorrectly]]
 
 ## Guidelines
-* [[Description Character Count Minimum 30 (nuspec)|DescriptionCharacterCountMinimum]]
+* [[Description Character Count Below 30 (nuspec)|DescriptionCharacterCountMinimum]]
 * [[IconUrl Missing (nuspec)|IconUrlMissing]]
 * [[Use of SourceForge (script)|UseOfSourceForge]]
 * [[Use of Get-BinRoot (script)|UseOfGetBinRoot]]
-* [[Install-BinFile with no Remove-BinFile (script)|InstallScriptWithInstallBinFileNeedsRemove]]
-* [[Custom Action in Install with No Uninstall (script)|InstallScriptWithUndoableActionsNeedsUninstallScript]]
-* [[LicenseUrl Should Not Match ProjectUrl (script)|LicenseUrlShouldNotMatchProjectUrl]]
-
+* [[Install-BinFile With No Remove-BinFile (script)|InstallScriptWithInstallBinFileNeedsRemove]]
+* [[Custom Action In Install With No Uninstall (script)|InstallScriptWithUndoableActionsNeedsUninstallScript]]
+* [[LicenseUrl Matches ProjectUrl (script)|LicenseUrlShouldNotMatchProjectUrl]]
+* [[LicenseUrl Missing (nuspec)|LicenseUrlMissing]]
+* [[PackageSourceUrl Missing (nuspec)|PackageSourceUrlMissing]]
+* [[ProjectSourceUrl Matches ProjectUrl (nuspec)|ProjectSourceUrlDoesNotMatchProjectUrl]]
+* [[ReleaseNotes Missing (nuspec)|ReleaseNotesNotEmpty]]
+* [[Script Is Too Long (script)|ScriptsContainTooManyLines]]
+* [[Script Contains Install-ChocolateyDesktopLink (script)|ScriptsDoNotContainDeprecatedInstallChocolateyDesktopLink]]
+* [[Script Contains Write-Chocolatey* Method (script)|ScriptsDoNotContainDeprecatedWriteChocolateyMethods]]
+* [[Script Contains Start-Process (script)|ScriptsDoNotContainStartProcess]]
+* [[Summary Missing (nuspec)|SummaryNotEmpty]]
+* [[Tags Missing (nuspec)|TagsNotEmpty]]
+* [[Title Missing (nuspec)|TitleNotEmpty]]
+* [[Title Matches Id (nuspec)|TitleNotSameAsPackageId]]
 
 ## Suggestions
-
+* [[Nuspec Enhancements Missing (nuspec)|NuspecEnhancementsMissing]]
 
 ## Notes
 * [[Binaries Included (package)|BinariesIncluded]]
+* [[Id Contains "." (package)|PackageIdUsesDots]]
