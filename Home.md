@@ -43,7 +43,8 @@ Here you will find a collection of more information and resources for when thing
 
 ## Suggestions
 * [[Nuspec Enhancements Missing (nuspec)|NuspecEnhancementsMissing]]
-* [[Use PNG or SVG for package icons | UsePngOrSvgForPackageIcons]]
+* [[Use PNG or SVG for package icons (nuspec) | UsePngOrSvgForPackageIcons]]
+* [[Don't Use Get-WmiObject For Finding Installed Packages (script)|DontUseGetWmiObjectForFindingInstalledPackages]
 
 ## Notes
 * [[Binaries Included (package)|BinariesIncluded]]
