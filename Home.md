@@ -40,6 +40,7 @@ Here you will find a collection of more information and resources for when thing
 * [[Title Missing (nuspec)|TitleNotEmpty]]
 * [[Title Matches Id (nuspec)|TitleNotSameAsPackageId]]
 * [[Admin Tag should be used when using Admin Helper Functions (script)|AdminTagShouldBeUsedWhenUsingAdminHelper]]
+* [[More Than 3 Installation Scripts (script)|MoreThan3InstallationScripts]]
 
 ## Suggestions
 * [[Nuspec Enhancements Missing (nuspec)|NuspecEnhancementsMissing]]
