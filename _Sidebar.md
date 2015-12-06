@@ -50,3 +50,4 @@ Always push the ***exact same*** version of the package during review! Package v
 * [[Id Contains "." (package)|PackageIdUsesDots]]
 * [[Chocolatey Dependency (package)|ChocolateyDependency]]
 * [[Usage of WScript (script)|UsageOfWScript]]
+* [[Usage of .CreateShortcut (script)|UsageOfCreateShortcut]]
