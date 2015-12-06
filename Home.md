@@ -52,3 +52,4 @@ Here you will find a collection of more information and resources for when thing
 * [[Id Contains "." (package)|PackageIdUsesDots]]
 * [[Chocolatey Dependency (package)|ChocolateyDependency]]
 * [[Usage of WScript (script)|UsageOfWScript]]
+* [[Usage of .CreateShortcut (script)|UsageOfCreateShortcut]]
