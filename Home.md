@@ -18,6 +18,7 @@ Here you will find a collection of more information and resources for when thing
 * [[Tags Have Commas (nuspec)|TagsAreSpaceSeparated]]
 * [[Tags Contain Chocolatey (nuspec)|TagsDoNotContainChocolatey]]
 * [[Uninstall Script Named Incorrectly (script)|UninstallAutomationScriptNamedCorrectly]]
+* [[Script Contains Usage of Installation Arguments (script)|ScriptContainsUsageOfInstallationArguments]]
 
 ## Guidelines
 * [[Description Character Count Below 30 (nuspec)|DescriptionCharacterCountMinimum]]
