@@ -16,6 +16,7 @@ Always push the ***exact same*** version of the package during review! Package v
 * [[Tags Have Commas (nuspec)|TagsAreSpaceSeparated]]
 * [[Tags Contain Chocolatey (nuspec)|TagsDoNotContainChocolatey]]
 * [[Uninstall Script Named Incorrectly (script)|UninstallAutomationScriptNamedCorrectly]]
+* [[Script Contains Usage of Installation Arguments (script)|ScriptContainsUsageOfInstallationArguments]]
 
 ## Guidelines
 * [[Description Character Count Below 30 (nuspec)|DescriptionCharacterCountMinimum]]
