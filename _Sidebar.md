@@ -54,3 +54,4 @@ Always push the ***exact same*** version of the package during review! Package v
 * [[Usage of WScript (script)|UsageOfWScript]]
 * [[Usage of .CreateShortcut (script)|UsageOfCreateShortcut]]
 * [[Usage of Rundll32 (script)|UsageOfRundll32]]
+* [[Usage of msiexec (script)|UsageOfMsiexec]]
