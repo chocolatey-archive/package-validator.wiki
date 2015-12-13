@@ -56,3 +56,4 @@ Here you will find a collection of more information and resources for when thing
 * [[Usage of WScript (script)|UsageOfWScript]]
 * [[Usage of .CreateShortcut (script)|UsageOfCreateShortcut]]
 * [[Usage of Rundll32 (script)|UsageOfRundll32]]
+* [[Usage of msiexec (script)|UsageOfMsiexec]]
