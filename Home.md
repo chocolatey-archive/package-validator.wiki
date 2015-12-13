@@ -43,6 +43,7 @@ Here you will find a collection of more information and resources for when thing
 * [[Admin Tag should be used when using Admin Helper Functions (script)|AdminTagShouldBeUsedWhenUsingAdminHelper]]
 * [[More Than 3 Installation Scripts (script)|MoreThan3InstallationScripts]]
 * [[Dependency With No Version (nuspec)|DependencyWithNoVersion]]
+* [[Deprecated Package Title Should Start With [Deprecated] (nuspec)|DeprecatedPackageTitleShouldStartWithDeprecated]]
 
 ## Suggestions
 * [[Nuspec Enhancements Missing (nuspec)|NuspecEnhancementsMissing]]
