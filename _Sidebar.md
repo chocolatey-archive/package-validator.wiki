@@ -17,6 +17,7 @@ Always push the ***exact same*** version of the package during review! Package v
 * [[Tags Contain Chocolatey (nuspec)|TagsDoNotContainChocolatey]]
 * [[Uninstall Script Named Incorrectly (script)|UninstallAutomationScriptNamedCorrectly]]
 * [[Script Contains Usage of Installation Arguments (script)|ScriptContainsUsageOfInstallationArguments]]
+* [[Deprecated Packages Must Have A Dependency (nuspec)|DeprecatedPackagesMustHaveADependency]]
 
 ## Guidelines
 * [[Description Character Count Below 30 (nuspec)|DescriptionCharacterCountMinimum]]
