@@ -12,7 +12,7 @@
 
 ## Recommended Solution
 
-Please update _ so that _
+Please add the admin tag to the list of tags you have in the nuspec.
 
 ## Reasoning
 
