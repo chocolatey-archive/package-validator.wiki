@@ -58,7 +58,7 @@ Suggestions are either newly introduced items that will later become Guidelines 
 * [[Don't Use Get-WmiObject For Finding Installed Packages (script)|DontUseGetWmiObjectForFindingInstalledPackages]]
 
 ## Notes
-Notes typically flag things for both you and the reviewer to go over. Sometimes this is the use of things that may or may not be necessary given the constraints of what you are trying to do and/or are harder for automation to flag for other reasons. Items found in Notes might be Requirements depending on the context.
+Notes typically flag things for both you and the reviewer to go over. Sometimes this is the use of things that may or may not be necessary given the constraints of what you are trying to do and/or are harder for automation to flag for other reasons. Items found in Notes might be Requirements depending on the context. A package version can be approved without addressing Note comments.
 
 * [[Binaries Included (package)|BinariesIncluded]]
 * [[Id Contains "." (nuspec)|PackageIdUsesDots]]
