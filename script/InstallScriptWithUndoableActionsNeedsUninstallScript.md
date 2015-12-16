@@ -4,7 +4,15 @@
 
 ## Issue
 
-In an automation script (`.ps1`/`.psm1`),
+In an automation script (`.ps1`/`.psm1`), you've used one of the following:
+ * Install-ChocolateyPath
+ * Install-ChocolateyEnvironmentVariable
+ * Install-ChocolateyExplorerMenuItem
+ * Install-ChocolateyShortcut
+ * Install-ChocolateyFileAssociation
+ * Install-BinFile / Generate-BinFile / Add-BinFile
+
+**Note**: The search can also hit a false positive if it finds any of the above words in your automation scripts (`ps1`/`psm1`).
 
 ## Recommended Solution
 
