@@ -49,6 +49,8 @@ Guidelines are strong suggestions that improve the quality of a package version.
 * [[Deprecated Package Title Should Start With [Deprecated] (nuspec)|DeprecatedPackageTitleShouldStartWithDeprecated]]
 
 ## Suggestions
+Suggestions are either newly introduced items that will later become guidelines or items that are don't carry enough weight to become a guideline. Either way they should be considered. A package version can be approved without addressing suggestion comments.
+
 * [[Nuspec Enhancements Missing (nuspec)|NuspecEnhancementsMissing]]
 * [[Use PNG or SVG for package icons (nuspec) | UsePngOrSvgForPackageIcons]]
 * [[Don't Use Get-WmiObject For Finding Installed Packages (script)|DontUseGetWmiObjectForFindingInstalledPackages]]
