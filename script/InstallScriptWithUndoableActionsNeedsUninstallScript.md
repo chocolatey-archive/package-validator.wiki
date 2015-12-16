@@ -4,7 +4,7 @@
 
 ## Issue
 
-In an automation script (`.ps1`/`.psm1`), you've used one of the following:
+In an automation scripts (`.ps1`/`.psm1`), the package has used one of the following:
  * Install-ChocolateyPath
  * Install-ChocolateyEnvironmentVariable
  * Install-ChocolateyExplorerMenuItem
@@ -12,7 +12,7 @@ In an automation script (`.ps1`/`.psm1`), you've used one of the following:
  * Install-ChocolateyFileAssociation
  * Install-BinFile / Generate-BinFile / Add-BinFile
 
-**Note**: The search can also hit a false positive if it finds any of the above words in your automation scripts (`ps1`/`psm1`).
+**Note**: The search can also hit a false positive if it finds any of the above words in the package's automation scripts.
 
 ## Recommended Solution
 
