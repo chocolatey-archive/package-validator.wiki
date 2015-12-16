@@ -1,3 +1,4 @@
+# Copyright Character Count Minimum
 
 ## Issue
 
@@ -5,4 +6,8 @@ In the nuspec, there is a `<copyright>` field. Usually a copyright contains year
 
 ## Recommended Solution
 
-Please update the copyright field so that it is using at least 4 characters. 
+Please update the copyright field so that it is using at least 4 characters.
+
+## Reasoning
+
+Usually the year alone takes up four characters, so properly setting a copyright would include years and name of company.

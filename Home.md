@@ -46,7 +46,7 @@ Guidelines are strong suggestions that improve the quality of a package version.
 * [[Title Missing (nuspec)|TitleNotEmpty]]
 * [[Title Matches Id (nuspec)|TitleNotSameAsPackageId]]
 * [[Admin Tag should be used when using Admin Helper Functions (nuspec)|AdminTagShouldBeUsedWhenUsingAdminHelper]]
-* [[More Than 3 Installation Scripts (script)|MoreThan3InstallationScripts]]
+* [[More Than 3 Installation Scripts (script)|MoreThanMaximumAutomationScripts]]
 * [[Dependency With No Version (nuspec)|DependencyWithNoVersion]]
 * [[Deprecated Package Title Should Start With [Deprecated] (nuspec)|DeprecatedPackageTitleShouldStartWithDeprecated]]
 

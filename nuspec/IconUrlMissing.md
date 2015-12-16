@@ -1,3 +1,4 @@
+# Icon is Missing
 ## Issue
 
 The nuspec is missing (or has commented out) the `iconUrl`, which points to an icon image for the underlying software the package is based on. If there is an existing icon/logo for the software, it should be included with the package.

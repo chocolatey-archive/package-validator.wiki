@@ -40,7 +40,7 @@ Always push the ***exact same*** version of the package during review! Package v
 * [[Title Missing (nuspec)|TitleNotEmpty]]
 * [[Title Matches Id (nuspec)|TitleNotSameAsPackageId]]
 * [[Admin Tag should be used when using Admin Helper Functions (nuspec)|AdminTagShouldBeUsedWhenUsingAdminHelper]]
-* [[More Than 3 Installation Scripts (script)|MoreThan3InstallationScripts]]
+* [[More Than 3 Installation Scripts (script)|MoreThanMaximumAutomationScripts]]
 * [[Dependency With No Version (nuspec)|DependencyWithNoVersion]]
 * [[Deprecated Package Title Should Start With [Deprecated] (nuspec)|DeprecatedPackageTitleShouldStartWithDeprecated]]
 
