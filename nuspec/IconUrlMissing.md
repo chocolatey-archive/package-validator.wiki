@@ -1,7 +1,10 @@
 ## Issue
 
-In the nuspec,
+The nuspec is missing (or has commented out) the `iconUrl`, which points to an icon image for the underlying software the package is based on. If there is an existing icon/logo for the software, it should be included with the package.
 
 ## Recommended Solution
 
-Please update _ so that _
+Add `<iconUrl>url_here</iconUrl>` to the nuspec following the [icon guidelines](https://github.com/chocolatey/choco/wiki/CreatePackages#package-icon-guidelines).
+
+## Why?
+We really want to see the IconUrl being used. It adds to the quality of the package when it has an icon to show. Some moderators want to see it being used properly, using the RawGit CDN. For further information on how to setup your icon with a Rawgit CDN URL, please see [icon guidelines](https://github.com/chocolatey/choco/wiki/CreatePackages#package-icon-guidelines). It's not as intuitive as you might hope.
