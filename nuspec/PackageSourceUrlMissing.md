@@ -1,13 +1,12 @@
-# Stub
-
-**NOTE**: This page is a stub that has not yet been filled out. If you have questions about this issue, please ask in the review or reach out on [Gitter](https://gitter.im/chocolatey/chocolatey.org)
-
+# PackageSourceUrl Is Missing
 ## Issue
 
-In the nuspec,
+In the nuspec, a `<packageSourceUrl />` was not found to exist. This is the url to the chocolatey package repository, not the software (unless they are the same).
 
 ## Recommended Solution
 
-Please update _ so that _
+Please add `packageSourceUrl`, pointing to the url where the Chocolatey package source resides.
 
 ## Reasoning
+
+`packageSourceUrl` allows potential collaborators to easily find your package source so they can provide fixes.
