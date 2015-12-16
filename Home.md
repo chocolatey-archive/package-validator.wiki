@@ -24,7 +24,7 @@ Requirements represent the minimum quality of a package that is acceptable. When
 
 ## Guidelines
 
-Guidelines are strong suggestions that improve the quality of a package version. These are considered something to fix for next time to increase the quality of the package. Over time Guidelines can become Requirements. A package version can be approved without addressing guideline comments but will reduce the quality of the package.
+Guidelines are strong suggestions that improve the quality of a package version. These are considered something to fix for next time to increase the quality of the package. Over time Guidelines can become Requirements. A package version can be approved without addressing Guideline comments but will reduce the quality of the package.
 
 * [[Description Character Count Below 30 (nuspec)|DescriptionCharacterCountMinimum]]
 * [[IconUrl Missing (nuspec)|IconUrlMissing]]
@@ -51,14 +51,14 @@ Guidelines are strong suggestions that improve the quality of a package version.
 * [[Deprecated Package Title Should Start With [Deprecated] (nuspec)|DeprecatedPackageTitleShouldStartWithDeprecated]]
 
 ## Suggestions
-Suggestions are either newly introduced items that will later become Guidelines or items that are don't carry enough weight to become a Guideline. Either way they should be considered. A package version can be approved without addressing suggestion comments.
+Suggestions are either newly introduced items that will later become Guidelines or items that are don't carry enough weight to become a Guideline. Either way they should be considered. A package version can be approved without addressing Suggestion comments.
 
 * [[Nuspec Enhancements Missing (nuspec)|NuspecEnhancementsMissing]]
 * [[Use PNG or SVG for package icons (nuspec) | UsePngOrSvgForPackageIcons]]
 * [[Don't Use Get-WmiObject For Finding Installed Packages (script)|DontUseGetWmiObjectForFindingInstalledPackages]]
 
 ## Notes
-Notes typically flag things for both you and the reviewer to go over. Sometimes this is the use of things that may or may not be necessary given the constraints of what you are trying to do and/or are harder for automation to flag for other reasons. Items found in notes might be requirements depending on the context.
+Notes typically flag things for both you and the reviewer to go over. Sometimes this is the use of things that may or may not be necessary given the constraints of what you are trying to do and/or are harder for automation to flag for other reasons. Items found in Notes might be Requirements depending on the context.
 
 * [[Binaries Included (package)|BinariesIncluded]]
 * [[Id Contains "." (nuspec)|PackageIdUsesDots]]
