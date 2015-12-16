@@ -24,7 +24,7 @@ Requirements represent the minimum quality of a package that is acceptable. When
 
 ## Guidelines
 
-Guidelines are strong suggestions that improve the quality of a package version. These are considered something to fix for next time to increase the quality of the package. Over time guidelines can become requirements. A package version can be approved without addressing guideline comments but will reduce the quality of the package.
+Guidelines are strong suggestions that improve the quality of a package version. These are considered something to fix for next time to increase the quality of the package. Over time Guidelines can become Requirements. A package version can be approved without addressing guideline comments but will reduce the quality of the package.
 
 * [[Description Character Count Below 30 (nuspec)|DescriptionCharacterCountMinimum]]
 * [[IconUrl Missing (nuspec)|IconUrlMissing]]
@@ -51,7 +51,7 @@ Guidelines are strong suggestions that improve the quality of a package version.
 * [[Deprecated Package Title Should Start With [Deprecated] (nuspec)|DeprecatedPackageTitleShouldStartWithDeprecated]]
 
 ## Suggestions
-Suggestions are either newly introduced items that will later become guidelines or items that are don't carry enough weight to become a guideline. Either way they should be considered. A package version can be approved without addressing suggestion comments.
+Suggestions are either newly introduced items that will later become Guidelines or items that are don't carry enough weight to become a Guideline. Either way they should be considered. A package version can be approved without addressing suggestion comments.
 
 * [[Nuspec Enhancements Missing (nuspec)|NuspecEnhancementsMissing]]
 * [[Use PNG or SVG for package icons (nuspec) | UsePngOrSvgForPackageIcons]]
