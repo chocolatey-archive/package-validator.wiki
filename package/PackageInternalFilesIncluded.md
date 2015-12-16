@@ -6,7 +6,11 @@
 
 In the package,
 
+
+
 ## Recommended Solution
+
+![image](https://cloud.githubusercontent.com/assets/63502/11837348/dc55564c-a3a5-11e5-9980-14dfff02a703.png)
 
 Please update _ so that _
 
