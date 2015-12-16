@@ -3,6 +3,8 @@
 Here you will find a collection of more information and resources for when things fail validation.
 
 ## Requirements
+Requirements represent the minimum quality of a package that is acceptable. When a package version has failed requirements, the package version requires fixing and/or response by the maintainer. If items are flagged correctly, they must be fixed before the package version can be approved. The exact same version should be uploaded during moderation review.
+
 * [[Copyright Character Count Below 4 (nuspec)|CopyrightCharacterCountMinimum]]
 * [[Description Missing (nuspec)|DescriptionNotEmpty]]
 * [[Install Script Named Incorrectly (script)|InstallScriptNamedCorrectly]]
@@ -56,6 +58,8 @@ Suggestions are either newly introduced items that will later become guidelines 
 * [[Don't Use Get-WmiObject For Finding Installed Packages (script)|DontUseGetWmiObjectForFindingInstalledPackages]]
 
 ## Notes
+Notes typically flag things for both you and the reviewer to go over. Sometimes this is the use of things that may or may not be necessary given the constraints of what you are trying to do and/or are harder for automation to flag for other reasons. Items found in notes might be requirements depending on the context.
+
 * [[Binaries Included (package)|BinariesIncluded]]
 * [[Id Contains "." (nuspec)|PackageIdUsesDots]]
 * [[Chocolatey Dependency (nuspec)|ChocolateyDependency]]
