@@ -2,7 +2,7 @@
 ## Issue
 
 
-
+**Note**: The search can also hit a false positive if it finds any of the following words in your automation scripts (`ps1`/`psm1`):
 * install-chocolateypackage
 * start-chocolateyprocessasadmin
 * install-chocolateyinstallpackage
