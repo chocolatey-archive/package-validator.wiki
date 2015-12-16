@@ -21,6 +21,9 @@ Here you will find a collection of more information and resources for when thing
 * [[Deprecated Packages Must Have A Dependency (nuspec)|DeprecatedPackagesMustHaveADependency]]
 
 ## Guidelines
+
+Guidelines are strong suggestions that improve the quality of a package version. These are considered something to fix for next time to increase the quality of the package. Over time guidelines can become requirements. A package version can be approved without addressing guideline comments but will reduce the quality of the package.
+
 * [[Description Character Count Below 30 (nuspec)|DescriptionCharacterCountMinimum]]
 * [[IconUrl Missing (nuspec)|IconUrlMissing]]
 * [[Use of SourceForge (script)|UseOfSourceForge]]
