@@ -39,7 +39,7 @@ Always push the ***exact same*** version of the package during review! Package v
 * [[Tags Missing (nuspec)|TagsNotEmpty]]
 * [[Title Missing (nuspec)|TitleNotEmpty]]
 * [[Title Matches Id (nuspec)|TitleNotSameAsPackageId]]
-* [[Admin Tag should be used when using Admin Helper Functions (script)|AdminTagShouldBeUsedWhenUsingAdminHelper]]
+* [[Admin Tag should be used when using Admin Helper Functions (nuspec)|AdminTagShouldBeUsedWhenUsingAdminHelper]]
 * [[More Than 3 Installation Scripts (script)|MoreThan3InstallationScripts]]
 * [[Dependency With No Version (nuspec)|DependencyWithNoVersion]]
 * [[Deprecated Package Title Should Start With [Deprecated] (nuspec)|DeprecatedPackageTitleShouldStartWithDeprecated]]
@@ -52,7 +52,7 @@ Always push the ***exact same*** version of the package during review! Package v
 ## Notes
 * [[Binaries Included (package)|BinariesIncluded]]
 * [[Id Contains "." (nuspec)|PackageIdUsesDots]]
-* [[Chocolatey Dependency (package)|ChocolateyDependency]]
+* [[Chocolatey Dependency (nuspec)|ChocolateyDependency]]
 * [[Usage of WScript (script)|UsageOfWScript]]
 * [[Usage of .CreateShortcut (script)|UsageOfCreateShortcut]]
 * [[Usage of Rundll32 (script)|UsageOfRundll32]]

@@ -2,7 +2,6 @@
 
 Here you will find a collection of more information and resources for when things fail validation.
 
-
 ## Requirements
 * [[Copyright Character Count Below 4 (nuspec)|CopyrightCharacterCountMinimum]]
 * [[Description Missing (nuspec)|DescriptionNotEmpty]]
