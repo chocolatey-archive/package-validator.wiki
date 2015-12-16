@@ -1,6 +1,9 @@
 
 ## Issue
 
+We detected that the package is using a helper function that requires administrative permissions, but the nuspec is missing the `admin` tag.
+
+**Note**: Starting on February 1, 2016, this will become a requirement for all future package approvals.
 
 **Note**: The search can also hit a false positive if it finds any of the following words in your automation scripts (`ps1`/`psm1`):
 * install-chocolateypackage
