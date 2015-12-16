@@ -41,7 +41,7 @@ Here you will find a collection of more information and resources for when thing
 * [[Tags Missing (nuspec)|TagsNotEmpty]]
 * [[Title Missing (nuspec)|TitleNotEmpty]]
 * [[Title Matches Id (nuspec)|TitleNotSameAsPackageId]]
-* [[Admin Tag should be used when using Admin Helper Functions (script)|AdminTagShouldBeUsedWhenUsingAdminHelper]]
+* [[Admin Tag should be used when using Admin Helper Functions (nuspec)|AdminTagShouldBeUsedWhenUsingAdminHelper]]
 * [[More Than 3 Installation Scripts (script)|MoreThan3InstallationScripts]]
 * [[Dependency With No Version (nuspec)|DependencyWithNoVersion]]
 * [[Deprecated Package Title Should Start With [Deprecated] (nuspec)|DeprecatedPackageTitleShouldStartWithDeprecated]]
@@ -53,8 +53,8 @@ Here you will find a collection of more information and resources for when thing
 
 ## Notes
 * [[Binaries Included (package)|BinariesIncluded]]
-* [[Id Contains "." (package)|PackageIdUsesDots]]
-* [[Chocolatey Dependency (package)|ChocolateyDependency]]
+* [[Id Contains "." (nuspec)|PackageIdUsesDots]]
+* [[Chocolatey Dependency (nuspec)|ChocolateyDependency]]
 * [[Usage of WScript (script)|UsageOfWScript]]
 * [[Usage of .CreateShortcut (script)|UsageOfCreateShortcut]]
 * [[Usage of Rundll32 (script)|UsageOfRundll32]]

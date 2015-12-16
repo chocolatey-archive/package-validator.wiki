@@ -51,7 +51,7 @@ Always push the ***exact same*** version of the package during review! Package v
 
 ## Notes
 * [[Binaries Included (package)|BinariesIncluded]]
-* [[Id Contains "." (package)|PackageIdUsesDots]]
+* [[Id Contains "." (nuspec)|PackageIdUsesDots]]
 * [[Chocolatey Dependency (package)|ChocolateyDependency]]
 * [[Usage of WScript (script)|UsageOfWScript]]
 * [[Usage of .CreateShortcut (script)|UsageOfCreateShortcut]]
