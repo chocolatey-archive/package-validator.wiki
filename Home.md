@@ -2,6 +2,8 @@
 
 Here you will find a collection of more information and resources for when things fail validation. A comprehensive set of how items are reviewed is found at https://github.com/chocolatey/choco/wiki/Moderation#requirements
 
+**NOTE**: If you find you are getting flagged for many of these items, you should consider using `choco new` to generate and adapt updated templates that have all of the latest recommendations.
+
 ## Requirements
 Requirements represent the minimum quality of a package that is acceptable. When a package version has failed requirements, the package version requires fixing and/or response by the maintainer. Provided a Requirement has flagged correctly, it ***must*** be fixed before the package version can be approved. The exact same version should be uploaded during moderation review.
 
