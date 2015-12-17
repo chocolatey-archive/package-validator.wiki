@@ -18,6 +18,7 @@ Always push the ***exact same*** version of the package during review! Package v
 * [[Uninstall Script Named Incorrectly (script)|UninstallAutomationScriptNamedCorrectly]]
 * [[Script Contains Usage of Installation Arguments (script)|ScriptContainsUsageOfInstallationArguments]]
 * [[Deprecated Packages Must Have A Dependency (nuspec)|DeprecatedPackagesMustHaveADependency]]
+* [[Install Script Shouldn't Call Uninstall Script (script)|InstallScriptShouldntCallUninstallScript]]
 
 ## Guidelines
 * [[Description Character Count Below 30 (nuspec)|DescriptionCharacterCountMinimum]]
