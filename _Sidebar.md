@@ -45,6 +45,7 @@ Always push the ***exact same*** version of the package during review! Package v
 * [[Dependency With No Version (nuspec)|DependencyWithNoVersion]]
 * [[Deprecated Package Title Should Start With [Deprecated] (nuspec)|DeprecatedPackageTitleShouldStartWithDeprecated]]
 * [[Comments Are Not Cleaned Up (script)|CommentsAreNotCleanedUp]]
+* [[Nuspec File Should Be UTF-8 (nuspec)|NuspecFileShouldBeUtf8]]
 
 ## Suggestions
 * [[Nuspec Enhancements Missing (nuspec)|NuspecEnhancementsMissing]]
