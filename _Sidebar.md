@@ -43,6 +43,7 @@ Always push the ***exact same*** version of the package during review! Package v
 * [[More Than 3 Installation Scripts (script)|MoreThanMaximumAutomationScripts]]
 * [[Dependency With No Version (nuspec)|DependencyWithNoVersion]]
 * [[Deprecated Package Title Should Start With [Deprecated] (nuspec)|DeprecatedPackageTitleShouldStartWithDeprecated]]
+* [[Comments Are Not Cleaned Up (script)|CommentsAreNotCleanedUp]]
 
 ## Suggestions
 * [[Nuspec Enhancements Missing (nuspec)|NuspecEnhancementsMissing]]
