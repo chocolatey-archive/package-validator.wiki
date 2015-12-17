@@ -4,7 +4,7 @@
 
 ## Issue
 
-In the scripts,
+In an automation script (`.ps1`/`.psm1`),
 
 ## Recommended Solution
 
