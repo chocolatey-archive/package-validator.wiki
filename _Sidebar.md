@@ -60,4 +60,4 @@ Always push the ***exact same*** version of the package during review! Package v
 * [[Usage of .CreateShortcut (script)|UsageOfCreateShortcut]]
 * [[Usage of Rundll32 (script)|UsageOfRundll32]]
 * [[Usage of msiexec (script)|UsageOfMsiexec]]
-* [[notSilent flag is being used (nuspec)|notSilentFlagIsBeingUsed]]
+* [[notSilent tag is being used (nuspec)|notSilentTagIsBeingUsed]]
