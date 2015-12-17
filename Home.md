@@ -70,3 +70,4 @@ Notes typically flag things for both you and the reviewer to go over. Sometimes 
 * [[Usage of .CreateShortcut (script)|UsageOfCreateShortcut]]
 * [[Usage of Rundll32 (script)|UsageOfRundll32]]
 * [[Usage of msiexec (script)|UsageOfMsiexec]]
+* [[notSilent flag is being used (nuspec)|notSilentFlagIsBeingUsed]]
