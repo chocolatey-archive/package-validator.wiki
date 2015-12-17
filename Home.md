@@ -23,6 +23,7 @@ Requirements represent the minimum quality of a package that is acceptable. When
 * [[Uninstall Script Named Incorrectly (script)|UninstallAutomationScriptNamedCorrectly]]
 * [[Script Contains Usage of Installation Arguments (script)|ScriptContainsUsageOfInstallationArguments]]
 * [[Deprecated Packages Must Have A Dependency (nuspec)|DeprecatedPackagesMustHaveADependency]]
+* [[Install Script Shouldn't Call Uninstall Script (script)|InstallScriptShouldntCallUninstallScript]]
 
 ## Guidelines
 
