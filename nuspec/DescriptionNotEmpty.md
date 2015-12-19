@@ -1,13 +1,9 @@
-# Stub
-
-**NOTE**: This page is a stub that has not yet been filled out. If you have questions about this issue, please ask in the review or reach out on [Gitter](https://gitter.im/chocolatey/chocolatey.org)
-
+# Description Is Empty
 ## Issue
-
-In the nuspec,
+In the nuspec, there is a `<description>` field. It was found to be missing or empty in the package. 
 
 ## Recommended Solution
 
-Please update _ so that _
+Please update the nuspec to include a `<description />` element that is non-empty.
 
 ## Reasoning
