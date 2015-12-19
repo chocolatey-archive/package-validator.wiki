@@ -75,3 +75,4 @@ Notes typically flag things for both you and the reviewer to go over. Sometimes 
 * [[Usage of Rundll32 (script)|UsageOfRundll32]]
 * [[Usage of msiexec (script)|UsageOfMsiexec]]
 * [[notSilent tag is being used (nuspec)|notSilentTagIsBeingUsed]]
+* [[Author Does Not Match Maintainer (nuspec)|AuthorDoesNotMatchMaintainer]]
