@@ -19,7 +19,7 @@ Always push the ***exact same*** version of the package during review! Package v
 * [[Script Contains Usage of Installation Arguments (script)|ScriptContainsUsageOfInstallationArguments]]
 * [[Deprecated Packages Must Have A Dependency (nuspec)|DeprecatedPackagesMustHaveADependency]]
 * [[Install Script Shouldn't Call Uninstall Script (script)|InstallScriptShouldntCallUninstallScript]]
-* [[Nupsec Contains Templated Values (nuspec)|NuspecShouldntContainTemplatedValues]]
+* [[Nupsec Contains Templated Values (nuspec)|NuspecDoesNotContainTemplatedValues]]
 
 ## Guidelines
 * [[Description Character Count Below 30 (nuspec)|DescriptionCharacterCountMinimum]]
