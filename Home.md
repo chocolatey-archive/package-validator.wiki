@@ -54,6 +54,7 @@ Guidelines are strong suggestions that improve the quality of a package version.
 * [[Deprecated Package Title Should Start With [Deprecated] (nuspec)|DeprecatedPackageTitleShouldStartWithDeprecated]]
 * [[Comments Are Not Cleaned Up (script)|CommentsAreNotCleanedUp]]
 * [[Nuspec File Should Be UTF-8 (nuspec)|NuspecFileShouldBeUtf8]]
+* [[Script Uses Custom Downloaders (script)|ScriptsDoNotUseDownloaders]]
 
 ## Suggestions
 Suggestions are either newly introduced items that will later become Guidelines or items that are don't carry enough weight to become a Guideline. Either way they should be considered. A package version can be approved without addressing Suggestion comments.
