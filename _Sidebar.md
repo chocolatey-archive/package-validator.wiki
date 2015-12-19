@@ -63,3 +63,4 @@ Always push the ***exact same*** version of the package during review! Package v
 * [[Usage of Rundll32 (script)|UsageOfRundll32]]
 * [[Usage of msiexec (script)|UsageOfMsiexec]]
 * [[notSilent tag is being used (nuspec)|notSilentTagIsBeingUsed]]
+* [[Author Does Not Match Maintainer (nuspec)|AuthorDoesNotMatchMaintainer]]
