@@ -9,7 +9,7 @@ Requirements represent the minimum quality of a package that is acceptable. When
 
 * [[Copyright Character Count Below 4 (nuspec)|CopyrightCharacterCountMinimum]]
 * [[Description Missing (nuspec)|DescriptionNotEmpty]]
-* [[Install Script Named Incorrectly (script)|InstallScriptNamedCorrectly]]
+* [[Install Script Named Incorrectly (package)|InstallScriptNamedCorrectly]]
 * [[Do Not Package Internal Files (package)|PackageInternalFilesIncluded]]
 * [[License Url Missing / License Acceptance is True (nuspec)|LicenseUrlMissingWhenLicenseAcceptanceTrue]]
 * [[Portable Package Uses Program Files (script)|PortablePackageScriptsDoNotUseProgramFiles]]
