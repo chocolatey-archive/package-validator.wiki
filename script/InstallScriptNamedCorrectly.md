@@ -1,13 +1,10 @@
-# Stub
-
-**NOTE**: This page is a stub that has not yet been filled out. If you have questions about this issue, please ask in the review or reach out on [Gitter](https://gitter.im/chocolatey/chocolatey.org)
+# Install Script Named Incorrectly
 
 ## Issue
-
-In an automation script (`.ps1`/`.psm1`),
+Your script is named incorrectly and will need to be renamed. A script named `chocolateyInstall.ps1` was not found in your package, but another script ending in `install.ps1` was found.
 
 ## Recommended Solution
-
-Please update _ so that _
+The install script should be named `chocolateyInstall.ps1` and be found in the tools folder.
 
 ## Reasoning
+Chocolatey looks for a known/named script. Without it, Chocolatey can't run PowerShell automation.
