@@ -24,7 +24,7 @@ Requirements represent the minimum quality of a package that is acceptable. When
 * [[Script Contains Usage of Installation Arguments (script)|ScriptContainsUsageOfInstallationArguments]]
 * [[Deprecated Packages Must Have A Dependency (nuspec)|DeprecatedPackagesMustHaveADependency]]
 * [[Install Script Shouldn't Call Uninstall Script (script)|InstallScriptShouldntCallUninstallScript]]
-* [[Nupsec Contains Templated Values (nuspec)|NuspecShouldntContainTemplatedValues]]
+* [[Nupsec Contains Templated Values (nuspec)|NuspecDoesNotContainTemplatedValues]]
 
 ## Guidelines
 
