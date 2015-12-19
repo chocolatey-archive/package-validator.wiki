@@ -4,7 +4,7 @@ Always push the ***exact same*** version of the package during review! Package v
 ## Requirements
 * [[Copyright Character Count Below 4 (nuspec)|CopyrightCharacterCountMinimum]]
 * [[Description Missing (nuspec)|DescriptionNotEmpty]]
-* [[Install Script Named Incorrectly (script)|InstallScriptNamedCorrectly]]
+* [[Install Script Named Incorrectly (package)|InstallScriptNamedCorrectly]]
 * [[Do Not Package Internal Files (package)|PackageInternalFilesIncluded]]
 * [[License Url Missing / License Acceptance is True (nuspec)|LicenseUrlMissingWhenLicenseAcceptanceTrue]]
 * [[Portable Package Uses Program Files (script)|PortablePackageScriptsDoNotUseProgramFiles]]
