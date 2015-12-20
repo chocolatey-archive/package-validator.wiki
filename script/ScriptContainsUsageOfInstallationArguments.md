@@ -1,13 +1,10 @@
-# Stub
-
-**NOTE**: This page is a stub that has not yet been filled out. If you have questions about this issue, please ask in the review or reach out on [Gitter](https://gitter.im/chocolatey/chocolatey.org)
-
+# Script Should Not Contain InstallArguments
 ## Issue
 
-In an automation script (`.ps1`/`.psm1`),
+In an automation script (`.ps1`/`.psm1`), the use of `chocolateyInstallArguments` was found. 
 
 ## Recommended Solution
 
-Please update _ so that _
+The package should instead use package parameters - see [[How to Parse Package Parameters|https://github.com/chocolatey/choco/wiki/How-To-Parse-PackageParameters-Argument]] and an example package to review for how to add information to the description would be the [[Git package|https://chocolatey.org/packages/git]].
 
 ## Reasoning
