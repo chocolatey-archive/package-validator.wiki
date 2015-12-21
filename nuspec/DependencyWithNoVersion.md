@@ -1,6 +1,6 @@
 # Dependency with No Version
-## WARNING
-There is a bug with this check - https://github.com/chocolatey/package-validator/issues/84
+## WARNING!
+**There is a bug with this check** - https://github.com/chocolatey/package-validator/issues/84
 If you have implemented the recommended fixes, you should see this go away on checks after this has been corrected.
 
 ## Issue
