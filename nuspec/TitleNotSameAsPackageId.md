@@ -1,6 +1,6 @@
 # Title and Package Id Should not Match
 ## Warning
-There is a bug where it is not taking case into account. Ensure that you implement the recommended solution and we will fix the bug.
+**There is a bug where it is not taking case into account. Ensure that you implement the recommended solution and we will fix the bug.**
 
 ## Issue
 In the nuspec, the id of the package `<id />` was found to match exactly with `<title />`. 
