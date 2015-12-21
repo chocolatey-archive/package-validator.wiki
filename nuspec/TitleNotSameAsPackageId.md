@@ -1,6 +1,5 @@
 # Title and Package Id Should not Match
-
-## Heads Up
+## Warning
 There is a bug where it is not taking case into account. Ensure that you implement the recommended solution and we will fix the bug.
 
 ## Issue
