@@ -1,6 +1,6 @@
 # Title and Package Id Should not Match
 ## WARNING!
-**There is a bug where it is not taking case into account. Ensure that you implement the recommended solution and we will fix the bug.**
+**There was a bug where it was not taking case into account. We've fixed the bug, but you may end up here.** - https://github.com/chocolatey/package-validator/issues/86
 
 ## Issue
 In the nuspec, the id of the package `<id />` was found to match exactly with `<title />`. 
