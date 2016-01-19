@@ -79,3 +79,4 @@ Notes typically flag things for both you and the reviewer to go over. Sometimes 
 * [[Usage of msiexec (script)|UsageOfMsiexec]]
 * [[notSilent tag is being used (nuspec)|notSilentTagIsBeingUsed]]
 * [[Author Does Not Match Maintainer (nuspec)|AuthorDoesNotMatchMaintainer]]
+* [[Package Id is too long, and doesn't contain dashes (nuspec)|PackageIdTooLongWithNoDashes]]
