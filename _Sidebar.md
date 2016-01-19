@@ -64,3 +64,4 @@ Always push the ***exact same*** version of the package during review! Package v
 * [[Usage of msiexec (script)|UsageOfMsiexec]]
 * [[notSilent tag is being used (nuspec)|notSilentTagIsBeingUsed]]
 * [[Author Does Not Match Maintainer (nuspec)|AuthorDoesNotMatchMaintainer]]
+* [[Package Id is too long, and doesn't contain dashes (nuspec)|PackageIdTooLongWithNoDashes]]
