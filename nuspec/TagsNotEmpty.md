@@ -1,13 +1,10 @@
-# Stub
-
-**NOTE**: This page is a stub that has not yet been filled out. If you have questions about this issue, please ask in the review or reach out on [Gitter](https://gitter.im/chocolatey/chocolatey.org)
-
+# Tags Are Empty
 ## Issue
-
-In the nuspec,
+In the nuspec, there is a `<tags />` element. It was found to be missing or empty in the package. 
 
 ## Recommended Solution
 
-Please update _ so that _
+Please update the nuspec to include a `<tags />` element that is non-empty. If your nuspec file is missing this field, you should run `choco new testpkg` and look at the output from that (ensure you have the [latest version of Chocolatey](https://chocolatey.org/packages?q=id%3Achocolatey)).
 
 ## Reasoning
+Tags aid in categorization of packages and underlying software. Tags should be relevant to the software that is being installed. It will give folks more options when searching for particular software on the site and may turn up in results it may have not otherwise came up in.
