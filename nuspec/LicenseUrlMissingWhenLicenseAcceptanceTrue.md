@@ -1,6 +1,6 @@
 # LicenseUrl Is Empty When Requiring License Acceptance
 ## Issue
-In the nuspec, there is a `<licenseUrl>` field. It was found to be missing or empty in the package. 
+In the nuspec, there is a `<licenseUrl>` element. It was found to be missing or empty in the package. 
 
 ## Recommended Solution
 
