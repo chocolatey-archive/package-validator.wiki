@@ -1,13 +1,10 @@
-# Stub
-
-**NOTE**: This page is a stub that has not yet been filled out. If you have questions about this issue, please ask in the review or reach out on [Gitter](https://gitter.im/chocolatey/chocolatey.org)
-
+# ProjectUrl Is Empty
 ## Issue
-
-In the nuspec,
+In the nuspec, there is a `<projectUrl />` element. It was found to be missing or empty in the package. 
 
 ## Recommended Solution
 
-Please update _ so that _
+Please update the nuspec to include a `<projectUrl />` element that is non-empty. If your nuspec file is missing this field, you should run `choco new testpkg` and look at the output from that (ensure you have the [latest version of Chocolatey](https://chocolatey.org/packages?q=id%3Achocolatey)).
 
 ## Reasoning
+This is also known as the software site. Without this information, folks do not have anything to go on besides the package. On the community feed we want to ensure that folks have places to go for more information, the software site is a requirement.
