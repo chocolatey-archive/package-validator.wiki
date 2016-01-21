@@ -1,13 +1,10 @@
-# Stub
-
-**NOTE**: This page is a stub that has not yet been filled out. If you have questions about this issue, please ask in the review or reach out on [Gitter](https://gitter.im/chocolatey/chocolatey.org)
-
+# Summary Is Empty
 ## Issue
-
-In the nuspec,
+In the nuspec, there is a `<summary />` element. It was found to be missing or empty in the package. 
 
 ## Recommended Solution
 
-Please update _ so that _
+Please update the nuspec to include a `<summary />` element that is non-empty. If your nuspec file is missing this field, you should run `choco new testpkg` and look at the output from that (ensure you have the [latest version of Chocolatey](https://chocolatey.org/packages?q=id%3Achocolatey)).
 
 ## Reasoning
+The summary gives a high level explanation that is a sentence explaining what the software is.
