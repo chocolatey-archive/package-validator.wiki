@@ -5,7 +5,7 @@ The nuspec is missing (or has commented out) the `iconUrl`, which points to an i
 
 ## Recommended Solution
 
-Add `<iconUrl>url_here</iconUrl>` to the nuspec following the [icon guidelines](https://github.com/chocolatey/choco/wiki/CreatePackages#package-icon-guidelines).
+Add `<iconUrl>url_here</iconUrl>` to the nuspec following the [icon guidelines](https://github.com/chocolatey/choco/wiki/CreatePackages#package-icon-guidelines). If your nuspec file is missing this field, you should run `choco new testpkg` and look at the output from that (ensure you have the [latest version of Chocolatey](https://chocolatey.org/packages?q=id%3Achocolatey)).
 
 ## Reasoning
 We really want to see the IconUrl being used. It adds to the quality of the package when it has an icon to show. Some moderators want to see it being used properly, using the RawGit CDN. For further information on how to setup your icon with a Rawgit CDN URL, please see [icon guidelines](https://github.com/chocolatey/choco/wiki/CreatePackages#package-icon-guidelines). It's not as intuitive as you might hope.
