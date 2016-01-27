@@ -23,6 +23,7 @@ Always push the ***exact same*** version of the package during review! Package v
 * [[Copyright and Author Fields Shouldn't Contain Email (nuspec)|CopyrightAndAuthorFieldsShouldntContainEmail]]
 * [[Operating System Index Files are packaged (package) |OperatingSystemIndexFilesIncluded]]
 * [[Comments Are Not Cleaned Up (script)|CommentsAreNotCleanedUp]]
+* [[Tags Missing (nuspec)|TagsNotEmpty]]
 
 ## Guidelines
 * [[Description Character Count Below 30 (nuspec)|DescriptionCharacterCountMinimum]]
@@ -41,7 +42,6 @@ Always push the ***exact same*** version of the package during review! Package v
 * [[Script Contains Write-Chocolatey* Method (script)|ScriptsDoNotContainDeprecatedWriteChocolateyMethods]]
 * [[Script Contains Start-Process (script)|ScriptsDoNotContainStartProcess]]
 * [[Summary Missing (nuspec)|SummaryNotEmpty]]
-* [[Tags Missing (nuspec)|TagsNotEmpty]]
 * [[Title Missing (nuspec)|TitleNotEmpty]]
 * [[Title Matches Id (nuspec)|TitleNotSameAsPackageId]]
 * [[Admin Tag should be used when using Admin Helper Functions (nuspec)|AdminTagShouldBeUsedWhenUsingAdminHelper]]
