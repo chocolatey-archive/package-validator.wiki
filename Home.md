@@ -30,6 +30,7 @@ Requirements represent the minimum quality of a package that is acceptable. When
 * [[Nupsec Contains Templated Values (nuspec)|NuspecDoesNotContainTemplatedValues]]
 * [[Copyright and Author Fields Shouldn't Contain Email (nuspec)|CopyrightAndAuthorFieldsShouldntContainEmail]]
 * [[Operating System Index Files are packaged (package) |OperatingSystemIndexFilesIncluded]]
+* [[Comments Are Not Cleaned Up (script)|CommentsAreNotCleanedUp]]
 
 ## Guidelines
 
@@ -58,7 +59,6 @@ Guidelines are strong suggestions that improve the quality of a package version.
 * [[More Than 3 Installation Scripts (script)|MoreThanMaximumAutomationScripts]]
 * [[Dependency With No Version (nuspec)|DependencyWithNoVersion]]
 * [[Deprecated Package Title Should Start With [Deprecated] (nuspec)|DeprecatedPackageTitleShouldStartWithDeprecated]]
-* [[Comments Are Not Cleaned Up (script)|CommentsAreNotCleanedUp]]
 * [[Nuspec File Should Be UTF-8 (nuspec)|NuspecFileShouldBeUtf8]]
 * [[Script Uses Custom Downloaders (script)|ScriptsDoNotUseDownloaders]]
 
