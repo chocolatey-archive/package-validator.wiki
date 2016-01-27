@@ -31,6 +31,7 @@ Requirements represent the minimum quality of a package that is acceptable. When
 * [[Copyright and Author Fields Shouldn't Contain Email (nuspec)|CopyrightAndAuthorFieldsShouldntContainEmail]]
 * [[Operating System Index Files are packaged (package) |OperatingSystemIndexFilesIncluded]]
 * [[Comments Are Not Cleaned Up (script)|CommentsAreNotCleanedUp]]
+* [[Tags Missing (nuspec)|TagsNotEmpty]]
 
 ## Guidelines
 
@@ -52,7 +53,6 @@ Guidelines are strong suggestions that improve the quality of a package version.
 * [[Script Contains Write-Chocolatey* Method (script)|ScriptsDoNotContainDeprecatedWriteChocolateyMethods]]
 * [[Script Contains Start-Process (script)|ScriptsDoNotContainStartProcess]]
 * [[Summary Missing (nuspec)|SummaryNotEmpty]]
-* [[Tags Missing (nuspec)|TagsNotEmpty]]
 * [[Title Missing (nuspec)|TitleNotEmpty]]
 * [[Title Matches Id (nuspec)|TitleNotSameAsPackageId]]
 * [[Admin Tag should be used when using Admin Helper Functions (nuspec)|AdminTagShouldBeUsedWhenUsingAdminHelper]]
