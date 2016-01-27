@@ -32,6 +32,7 @@ Requirements represent the minimum quality of a package that is acceptable. When
 * [[Operating System Index Files are packaged (package) |OperatingSystemIndexFilesIncluded]]
 * [[Comments Are Not Cleaned Up (script)|CommentsAreNotCleanedUp]]
 * [[Tags Missing (nuspec)|TagsNotEmpty]]
+* [[Package Id shouldn't include version information (nuspec) | PackageIdIncludeVersionInformation]]
 
 ## Guidelines
 
