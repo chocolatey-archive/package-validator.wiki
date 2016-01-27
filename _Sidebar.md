@@ -22,6 +22,7 @@ Always push the ***exact same*** version of the package during review! Package v
 * [[Nupsec Contains Templated Values (nuspec)|NuspecDoesNotContainTemplatedValues]]
 * [[Copyright and Author Fields Shouldn't Contain Email (nuspec)|CopyrightAndAuthorFieldsShouldntContainEmail]]
 * [[Operating System Index Files are packaged (package) |OperatingSystemIndexFilesIncluded]]
+* [[Comments Are Not Cleaned Up (script)|CommentsAreNotCleanedUp]]
 
 ## Guidelines
 * [[Description Character Count Below 30 (nuspec)|DescriptionCharacterCountMinimum]]
@@ -47,7 +48,6 @@ Always push the ***exact same*** version of the package during review! Package v
 * [[More Than 3 Installation Scripts (script)|MoreThanMaximumAutomationScripts]]
 * [[Dependency With No Version (nuspec)|DependencyWithNoVersion]]
 * [[Deprecated Package Title Should Start With [Deprecated] (nuspec)|DeprecatedPackageTitleShouldStartWithDeprecated]]
-* [[Comments Are Not Cleaned Up (script)|CommentsAreNotCleanedUp]]
 * [[Nuspec File Should Be UTF-8 (nuspec)|NuspecFileShouldBeUtf8]]
 * [[Script Uses Custom Downloaders (script)|ScriptsDoNotUseDownloaders]]
 
