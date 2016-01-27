@@ -24,6 +24,7 @@ Always push the ***exact same*** version of the package during review! Package v
 * [[Operating System Index Files are packaged (package) |OperatingSystemIndexFilesIncluded]]
 * [[Comments Are Not Cleaned Up (script)|CommentsAreNotCleanedUp]]
 * [[Tags Missing (nuspec)|TagsNotEmpty]]
+* [[Package Id shouldn't include version information (nuspec) | PackageIdIncludeVersionInformation]]
 
 ## Guidelines
 * [[Description Character Count Below 30 (nuspec)|DescriptionCharacterCountMinimum]]
