@@ -1,13 +1,13 @@
-# Stub
-
-**NOTE**: This page is a stub that has not yet been filled out. If you have questions about this issue, please ask in the review or reach out on [Gitter](https://gitter.im/chocolatey/chocolatey.org)
+# Tags Found With Commas
 
 ## Issue
 
-In the nuspec,
+In the nuspec in the `<tags />` element, the verifier found that the tags were separated with commas. They should only be separated with spaces.
 
 ## Recommended Solution
 
-Please update _ so that _
+Please remove the commas from the `<tags />` element. 
 
 ## Reasoning
+
+We could just fix this on Chocolatey.org, but tags are used in other places besides just Chocolatey.org, and they are expected to be space separated.
