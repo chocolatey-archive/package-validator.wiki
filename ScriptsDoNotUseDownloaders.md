@@ -10,4 +10,6 @@ In an automation script (`.ps1`/`.psm1`),
 
 Please update _ so that _
 
+0.9.10 supports passing headers to Get-ChocolateyWebFile and other methods that download.
+
 ## Reasoning
