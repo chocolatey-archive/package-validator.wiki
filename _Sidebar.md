@@ -20,7 +20,7 @@ Always push the ***exact same*** version of the package during review! Package v
 * [[Deprecated Packages Must Have A Dependency (nuspec)|DeprecatedPackagesMustHaveADependency]]
 * [[Install Script Shouldn't Call Uninstall Script (script)|InstallScriptShouldntCallUninstallScript]]
 * [[Nupsec Contains Templated Values (nuspec)|NuspecDoesNotContainTemplatedValues]]
-* [[Copyright and Author Fields Shouldn't Contain Email (nuspec)|CopyrightAndAuthorFieldsShouldntContainEmail]]
+* [[Nuspec Contains Email (nuspec)|NuspecDoesNotContainEmail]]
 * [[Operating System Index Files are packaged (package) |OperatingSystemIndexFilesIncluded]]
 * [[Comments Are Not Cleaned Up (script)|CommentsAreNotCleanedUp]]
 * [[Tags Missing (nuspec)|TagsNotEmpty]]
