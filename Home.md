@@ -33,6 +33,7 @@ Requirements represent the minimum quality of a package that is acceptable. When
 * [[Comments Are Not Cleaned Up (script)|CommentsAreNotCleanedUp]]
 * [[Tags Missing (nuspec)|TagsNotEmpty]]
 * [[Prerelease information shouldn't be included as part of Package Id (nuspec) | PrereleaseVersionAsPartOfPackageId]]
+* [[Source Control Ignore Files Are Packaged (package) | SourceControlIgnoreFilesIncluded]]
 
 ## Guidelines
 
