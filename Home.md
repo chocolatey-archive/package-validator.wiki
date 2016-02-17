@@ -28,7 +28,7 @@ Requirements represent the minimum quality of a package that is acceptable. When
 * [[Deprecated Packages Must Have A Dependency (nuspec)|DeprecatedPackagesMustHaveADependency]]
 * [[Install Script Shouldn't Call Uninstall Script (script)|InstallScriptShouldntCallUninstallScript]]
 * [[Nupsec Contains Templated Values (nuspec)|NuspecDoesNotContainTemplatedValues]]
-* [[Copyright and Author Fields Shouldn't Contain Email (nuspec)|CopyrightAndAuthorFieldsShouldntContainEmail]]
+* [[Nuspec Contains Email (nuspec)|NuspecDoesNotContainEmail]]
 * [[Operating System Index Files are packaged (package) |OperatingSystemIndexFilesIncluded]]
 * [[Comments Are Not Cleaned Up (script)|CommentsAreNotCleanedUp]]
 * [[Tags Missing (nuspec)|TagsNotEmpty]]
