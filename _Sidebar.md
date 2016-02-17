@@ -25,6 +25,7 @@ Always push the ***exact same*** version of the package during review! Package v
 * [[Comments Are Not Cleaned Up (script)|CommentsAreNotCleanedUp]]
 * [[Tags Missing (nuspec)|TagsNotEmpty]]
 * [[Prerelease information shouldn't be included as part of Package Id (nuspec) | PrereleaseVersionAsPartOfPackageId]]
+* [[Source Control Ignore Files Are Packaged (package) | SourceControlIgnoreFilesIncluded]]
 
 ## Guidelines
 * [[Description Character Count Below 30 (nuspec)|DescriptionCharacterCountMinimum]]
