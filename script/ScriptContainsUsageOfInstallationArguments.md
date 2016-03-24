@@ -25,4 +25,4 @@ This behavior is unnecessary as Chocolatey already does this in the background. 
 $installArguments = " /Q /IAcceptSQLServerLicenseTerms /ACTION=install /INSTANCEID=SQLEXPRESS /INSTANCENAME=SQLEXPRESS /UPDATEENABLED=FALSE "
 ~~~
 
-The consumer will decide to override install arguments or append to the current set with `--install-arguments` and `--override-arguments`, see https://github.com/chocolatey/choco/wiki/CommandsInstall#options-and-switches
+The consumer will decide to override install arguments or append to the current set with `--install-arguments`/`--ia` and `--override-arguments`/`-o`, see https://github.com/chocolatey/choco/wiki/CommandsInstall#options-and-switches
