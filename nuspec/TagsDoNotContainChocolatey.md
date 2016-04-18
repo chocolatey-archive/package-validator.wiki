@@ -1,7 +1,7 @@
 # Tags Contain Chocolatey
 
 ## Issue
-In the nuspec, there is a `<tag />` element that contains `chocolatey` as one of the tags.
+In the nuspec, there is a `<tag />` element that contains `chocolatey` as one of the values.
 
 ## Recommended Solution
 
