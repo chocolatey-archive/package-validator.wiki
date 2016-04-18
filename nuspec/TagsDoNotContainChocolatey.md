@@ -1,13 +1,11 @@
-# Stub
-
-**NOTE**: This page is a stub that has not yet been filled out. If you have questions about this issue, please ask in the review or reach out on [Gitter](https://gitter.im/chocolatey/chocolatey.org)
+# Tags Contain Chocolatey
 
 ## Issue
-
-In the nuspec,
+In the nuspec, there is a `<tag />` element that contains "chocolatey" as one of the tags.
 
 ## Recommended Solution
 
-Please update _ so that _
+Please update the nuspect to remove the `chocolatey` tag from the list of tags you have in the nuspec.
 
 ## Reasoning
+The `chocolatey` tag is specifically for things that are about Chocolatey and its framework, not about packages that can be installed with Chocolatey. If the purpose was for packages that are Chocolatey compatible, every package on https://chocolatey.org/packages would contain `chocolatey` for a tag and thus reduce the usefulness of the tag.
