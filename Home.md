@@ -34,6 +34,7 @@ Requirements represent the minimum quality of a package that is acceptable. When
 * [[Tags Missing (nuspec)|TagsNotEmpty]]
 * [[Prerelease information shouldn't be included as part of Package Id (nuspec) | PrereleaseVersionAsPartOfPackageId]]
 * [[Source Control Ignore Files Are Packaged (package) | SourceControlIgnoreFilesIncluded]]
+* [[Description Character Count Above 4000 (nuspec)|DescriptionCharacterCountMaximum]]
 
 ## Guidelines
 
