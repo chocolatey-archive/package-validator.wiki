@@ -19,7 +19,9 @@ Please add the admin tag to the list of tags you have in the nuspec.
 
 ### Example
 
+~~~xml
 <tags>other tags admin</tags>
+~~~
 
 ## Reasoning
 
