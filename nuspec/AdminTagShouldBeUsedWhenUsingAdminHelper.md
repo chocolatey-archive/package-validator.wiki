@@ -17,6 +17,10 @@ We detected that the package is using a helper function that requires administra
 
 Please add the admin tag to the list of tags you have in the nuspec.
 
+### Example
+
+<tags>other tags admin</tags>
+
 ## Reasoning
 
 This is done so that folks can filter out packages that are known to require administrative/elevated permissions in cases where folks wouldn't have admin permissions.
