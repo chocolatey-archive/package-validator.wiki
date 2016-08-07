@@ -27,6 +27,7 @@ Always push the ***exact same*** version of the package during review! Package v
 * [[Prerelease information shouldn't be included as part of Package Id (nuspec) | PrereleaseVersionAsPartOfPackageId]]
 * [[Source Control Ignore Files Are Packaged (package) | SourceControlIgnoreFilesIncluded]]
 * [[Description Character Count Above 4000 (nuspec)|DescriptionCharacterCountMaximum]]
+* [[Checksum Should Be Used (script) | ChecksumShouldBeUsed]]
 
 ## Guidelines
 * [[Description Character Count Below 30 (nuspec)|DescriptionCharacterCountMinimum]]
