@@ -10,6 +10,7 @@ Please update the nuspec to contain one or more of the following:
   * `docsUrl` - points to the location of the wiki or docs of the software
   * `mailingListUrl` - points to the forum or email list group for the software
   * `bugTrackerUrl` - points to the location where issues and tickets can be accessed
+  * `packageSourceUrl` - points to the location of your chocolatey package files in source (e.g. `https://github.com/chocolatey/chocolatey-coreteampackages`)
   * `projectSourceUrl` - points to the location of the underlying software source
 
 **NOTE**: You must use `choco pack` with at least version [0.9.9.7](https://github.com/chocolatey/choco/blob/master/CHANGELOG.md#0997-june-20-2015) (see [#205](https://github.com/chocolatey/choco/issues/205)) to use these elements. Using NuGet or `nuget.exe` will error on this element.
