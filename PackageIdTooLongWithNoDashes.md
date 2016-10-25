@@ -1,13 +1,14 @@
-# Stub
-
-**NOTE**: This page is a stub that has not yet been filled out. If you have questions about this issue, please ask in the review or reach out on [Gitter](https://gitter.im/chocolatey/chocolatey.org)
-
+# Package Id Is Too Long with No Dashes
 ## Issue
 
-In the nuspec,
+The package id is longer than 20 characters but does not include dashes (`-`) to break up the words to make it readable.
 
 ## Recommended Solution
 
-Please update _ so that _
+If this is a new package that has never been approved, moderators will review and reject the package for one that will be pushed with a new id that meets the [package naming guidelines](https://github.com/chocolatey/choco/wiki/CreatePackages#naming-your-package).
+
+If this is an already existing package, there is really nothing you can do at this time aside from deprecate the current package in favor of a newly created one. Please see [deprecating a package](https://github.com/chocolatey/choco/wiki/How-To-Deprecate-A-Chocolatey-Package) 
 
 ## Reasoning
+
+A name for a package id should be easily understandable. When it becomes really long with no breaks, it makes it hard to understand on first view where each word is.
