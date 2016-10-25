@@ -11,4 +11,4 @@ If this is an already existing package, there is really nothing you can do at th
 
 ## Reasoning
 
-Naming should be consistent for packages on the community feed so it's easy to understand 
+Naming should be consistent for packages on the community feed so it's easy to understand.
