@@ -11,4 +11,4 @@ If this is an already existing package, there is really nothing you can do at th
 
 ## Reasoning
 
-A name for a package id should be easily understandable. When it becomes really long with no breaks, it makes it hard to understand on first view where each word is.
+A name for a package id should be easily understandable. When it becomes really long with no breaks, it makes it hard to understand on first view where each word is. Consider that when folks see a package id, it will be in lowercase, e.g. `this-package-id` is easier to digest than `thispackageid`.
