@@ -27,6 +27,7 @@ Always push the ***exact same*** version of the package during review! Package v
 * [[Source Control Ignore Files Are Packaged (package) | SourceControlIgnoreFilesIncluded]]
 * [[Description Character Count Above 4000 (nuspec)|DescriptionCharacterCountMaximum]]
 * [[Checksum Should Be Used (script) | ChecksumShouldBeUsed]]
+* [[Scripts Do Not Download Software From FossHub (script)| ScriptsDoNotDownloadFromFossHub]]
 
 ## Guidelines
 * [[Description Character Count Below 30 (nuspec)|DescriptionCharacterCountMinimum]]
