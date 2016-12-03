@@ -1,7 +1,3 @@
-# Stub
-
-**NOTE**: This page is a stub that has not yet been filled out. If you have questions about this issue, please ask in the review or reach out on [Gitter](https://gitter.im/chocolatey/chocolatey.org)
-
 ## Issue
 
 In automation scripts (`.ps1`/`.psm1`), the package has used a chocolatey command that should not be used. Rather a dependency should be taken on a package.
@@ -14,7 +10,7 @@ In automation scripts (`.ps1`/`.psm1`), the package has used a chocolatey comman
 
 ## Recommended Solution
 
-Please add dependencies to the nuspec. 
+Please add dependencies to the nuspec.
 
 ## Reasoning
 Calling Chocolatey commands when running Chocolatey is considered an anti-pattern, and it hides dependency required for other packages, which should be expressed.
