@@ -1,4 +1,4 @@
-# Scripts Do Not Download From FossHub
+# Automation Scripts Should Not Download From FossHub
 
 ## Issue
 
