@@ -36,6 +36,7 @@ Requirements represent the minimum quality of a package that is acceptable. When
 * [[Description Character Count Above 4000 (nuspec)|DescriptionCharacterCountMaximum]]
 * [[Checksum Should Be Used (script) | ChecksumShouldBeUsed]]
 * [[Scripts Do Not Download Software From FossHub (script)| ScriptsDoNotDownloadFromFossHub]]
+* [[Package Id Does Not End With .config (nuspec)| PackageIdDoesNotEndWithConfig]]
 
 ## Guidelines
 
