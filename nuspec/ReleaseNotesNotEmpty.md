@@ -6,4 +6,4 @@ In the nuspec, there is a `<releaseNotes />` element. It was found to be missing
 Please update the nuspec to include a `<releaseNotes />` element that is non-empty. If your nuspec file is missing this field, you should run `choco new testpkg` and look at the output from that as a comparison to your current package (ensure you have the [latest version of Chocolatey](https://chocolatey.org/packages?q=id%3Achocolatey)).
 
 ## Reasoning
-The release notes field gives folks a way of knowing what has changed between versions of the software (and sometimes related to pacakging changes).
+The release notes field gives folks a way of knowing what has changed between versions of the software (and sometimes related to packaging changes).
