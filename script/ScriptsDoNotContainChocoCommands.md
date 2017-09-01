@@ -1,5 +1,5 @@
+# Scripts Contain Choco Commands
 ## Issue
-
 In automation scripts (`.ps1`/`.psm1`), the package has used a chocolatey command that should not be used. Rather a dependency should be taken on a package.
 
  * cinst
@@ -9,7 +9,6 @@ In automation scripts (`.ps1`/`.psm1`), the package has used a chocolatey comman
 **Note**: The search can also hit a false positive if it finds any of the above words in the package's automation scripts.
 
 ## Recommended Solution
-
 Please add dependencies to the nuspec.
 
 ## Reasoning

@@ -1,5 +1,4 @@
 # Install Script Named Incorrectly
-
 ## Issue
 Your script is named incorrectly and will need to be renamed. A script named `chocolateyInstall.ps1` was not found in your package, but another script ending in `install.ps1` was found.
 

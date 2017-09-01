@@ -1,11 +1,8 @@
 # Automation Scripts Should Not Download From FossHub
-
 ## Issue
-
 In automation scripts (`.ps1`/`.psm1`), the package has attempted to download software from FossHub. FossHub has expressed a desire for this not to happen. They offset the costs of bandwidth with ad revenue and cannot make up for those bandwidth costs when a script does the downloading instead of a human who visits the page to download the software.
 
 ## Recommended Solution(s)
-
 ### Option 1 - Alternative Official Locations
 Look for an alternative download location that is legitimate.
 

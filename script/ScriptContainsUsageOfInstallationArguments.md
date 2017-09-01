@@ -1,10 +1,8 @@
 # Script Should Not Contain InstallArguments
 ## Issue
-
-In an automation script (`.ps1`/`.psm1`), the use of `chocolateyInstallArguments` was found. 
+In an automation script (`.ps1`/`.psm1`), the use of `chocolateyInstallArguments` was found.
 
 ## Recommended Solution
-
 The package should instead use package parameters - see [[How to Parse Package Parameters|https://github.com/chocolatey/choco/wiki/How-To-Parse-PackageParameters-Argument]] and an example package to review for how to add information to the description would be the [[Git package|https://chocolatey.org/packages/git]].
 
 ## Reasoning
@@ -19,7 +17,7 @@ if ([string]::IsNullOrEmpty($installArguments )) {
 }
 ~~~
 
-This behavior is unnecessary as Chocolatey already does this in the background. All you need to do in the script is set the install arguments. 
+This behavior is unnecessary as Chocolatey already does this in the background. All you need to do in the script is set the install arguments.
 
 ~~~powershell
 $installArguments = " /Q /IAcceptSQLServerLicenseTerms /ACTION=install /INSTANCEID=SQLEXPRESS /INSTANCENAME=SQLEXPRESS /UPDATEENABLED=FALSE "

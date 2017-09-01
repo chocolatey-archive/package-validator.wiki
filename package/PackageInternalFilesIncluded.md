@@ -1,17 +1,14 @@
-# Stub
-
-**NOTE**: This page is a stub that has not yet been filled out. If you have questions about this issue, please ask in the review or reach out on [Gitter](https://gitter.im/chocolatey/chocolatey.org)
-
+# Internal Packaging Files Included
 ## Issue
-
-In the package,
-
-
+You have repackaged an existing package that you unpacked without removing some of the packaging files from the original.
 
 ## Recommended Solution
+Please remove the following files:
 
-![image](https://cloud.githubusercontent.com/assets/63502/11837348/dc55564c-a3a5-11e5-9980-14dfff02a703.png)
-
-Please update _ so that _
+* [Content_Types].xml
+* Files ending in .psmdcp
+* Files ending .rels
+* _rels directory and its contents
 
 ## Reasoning
+The package will have issues if these are included again.
