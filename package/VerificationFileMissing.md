@@ -7,5 +7,15 @@ Please add the a file named VERIFICATION.txt. You can see the format for that fi
 
 This check also looks for `VERIFICATION` and `VERIFICATION.md`. Casing doesn't matter for validation.
 
+**NOTE:** Providing checksums in verification is helpful, but OPTIONAL. The package already captures the checksums for binaries and displays that on the package page, so a user can use VERFICATION to download the actual and verify it against the items listed in the files section of the package page.
+
+
+If you are the software vendor (author), your verification file can be much simpler. Take a look at how NUnit provides verification - https://chocolatey.org/packages/nunit-console-runner#files:
+
+> VERIFICATION
+> Verification is intended to assist the Chocolatey moderators and community in verifying that this package's contents are trustworthy.
+>
+> This package is published by the NUnit Project itself. The binaries are identical to other package types published by the project, in particular the NUnit.ConsoleRunner nuget package.
+
 ## Reasoning
 If you include binaries in the package, even if you are the software vendor, you need to include a VERIFICATION.txt file. This allows moderators and the community build trust in using the package. A verification file tells folks how to verify the files are legitimate, whether specific instructions on verification with the official location, or with a notice that you are the software vendor.
