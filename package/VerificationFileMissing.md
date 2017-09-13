@@ -9,7 +9,7 @@ This check also looks for `VERIFICATION` and `VERIFICATION.md`. Casing doesn't m
 
 **NOTE:** Providing checksums in verification is helpful, but OPTIONAL. The package already captures the checksums for binaries and displays that on the package page, so a user can use VERFICATION to download the actual and verify it against the items listed in the files section of the package page.
 
-
+### Software Author / Vendor Specific
 If you are the software vendor (author), your verification file can be much simpler. Take a look at how NUnit provides verification - https://chocolatey.org/packages/nunit-console-runner#files:
 
 > VERIFICATION
