@@ -17,5 +17,7 @@ If you are the software vendor (author), your verification file can be much simp
 >
 > This package is published by the NUnit Project itself. The binaries are identical to other package types published by the project, in particular the NUnit.ConsoleRunner nuget package.
 
+Doing something similar is enough for Verification - since you own the binaries and your are the package maintainer, folks are choosing to trust in you already to use the software.  The additional checks with the VirusTotal scans on the community repository may help folks feel even better about using your packages.
+
 ## Reasoning
 If you include binaries in the package, even if you are the software vendor, you need to include a VERIFICATION.txt file. This allows moderators and the community build trust in using the package. A verification file tells folks how to verify the files are legitimate, whether specific instructions on verification with the official location, or with a notice that you are the software vendor.
