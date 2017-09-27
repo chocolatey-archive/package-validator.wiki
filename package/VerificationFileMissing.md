@@ -3,11 +3,11 @@
 In the package, you have included binaries but have not given moderators and the community a way to verify the files are legitimate.
 
 ## Recommended Solution
-Please add a file named VERIFICATION.txt. You can see the format for that file if you call `choco new test` (upgrade to the latest version of Chocolatey first) and look at the generated file in `test\tools\VERFICATION.txt`
+Please add a file named VERIFICATION.txt. You can see the format for that file if you call `choco new test` (upgrade to the latest version of Chocolatey first) and look at the generated file in `test\tools\VERIFICATION.txt`
 
 This check also looks for `VERIFICATION` and `VERIFICATION.md`. Casing doesn't matter for validation.
 
-**NOTE:** Providing checksums in verification is helpful, but OPTIONAL. The package already captures the checksums for binaries and displays that on the package page, so a user can use VERFICATION to download the actual and verify it against the items listed in the files section of the package page.
+**NOTE:** Providing checksums in verification is helpful, but OPTIONAL. The package already captures the checksums for binaries and displays that on the package page, so a user can use VERIFICATION to download the actual and verify it against the items listed in the files section of the package page.
 
 ### Software Author / Vendor Specific
 If you are the software vendor (author), your verification file can be much simpler. Take a look at how NUnit provides verification - https://chocolatey.org/packages/nunit-console-runner#files:
