@@ -1,13 +1,28 @@
-# Stub
-
-**NOTE**: This page is a stub that has not yet been filled out. If you have questions about this issue, please ask in the review or reach out on [Gitter](https://gitter.im/chocolatey/chocolatey.org)
-
+# Binaries Included
 ## Issue
 
-In the package,
+In the package, you have included binaries that match one of the following extensions:
+
+* exe
+* msi
+* msu
+* msp
+* dll
+* 7z
+* zip
+* gz
+* tar
+* rar
+* sfx
+* iso
+* dmg
+* so
+* jar
 
 ## Recommended Solution
 
-Please update _ so that _
+Please remove the binaries or update the package with a [license file](LicenseFileMissing) and a [verification file](VerificationFileMissing).
 
 ## Reasoning
+
+If you include binaries in the package, even if you are the software vendor, you need to include confirmation of the right to distribute and verification that the files are legitimate.
