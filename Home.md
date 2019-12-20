@@ -39,6 +39,7 @@ Requirements represent the minimum quality of a package that is acceptable. When
 * [[Checksum Should Be Used (script) | ChecksumShouldBeUsed]]
 * [[Scripts Do Not Download Software From FossHub (script)| ScriptsDoNotDownloadFromFossHub]]
 * [[Package Id Does Not End With .config (nuspec)| PackageIdDoesNotEndWithConfig]]
+* [[Description Invalid Markdown Heading (nuspec)| DescriptionValidMarkdownHeading]]
 
 ## Guidelines
 
