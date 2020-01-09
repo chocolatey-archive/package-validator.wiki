@@ -18,6 +18,10 @@ Depending on which nuspec element is being validated, failing this rule will eit
 * releaseNotes - Guideline
 * wikiUrl - Requirement
 
+**NOTE:**
+
+Within the Description and ReleaseNotes elements, all URL's contained within them will be validated.
+
 ## Recommended Solution
 
 Please update the incorrect field(s) so that it results in a valid URL.
