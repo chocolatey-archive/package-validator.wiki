@@ -32,6 +32,7 @@ Always push the ***exact same*** version of the package during review! Package v
 * [[Scripts Do Not Download Software From FossHub (script)| ScriptsDoNotDownloadFromFossHub]]
 * [[Package Id Does Not End With .config (nuspec)| PackageIdDoesNotEndWithConfig]]
 * [[Description Valid Markdown Heading (nuspec)| DescriptionValidMarkdownHeading]]
+* [[Invalid URL (nuspec) | InvalidUrlProvided]]
 
 ## Guidelines
 * [[Description Character Count Below 30 (nuspec)|DescriptionCharacterCountMinimum]]
@@ -58,6 +59,7 @@ Always push the ***exact same*** version of the package during review! Package v
 * [[Deprecated Package Title Should Start With [Deprecated] (nuspec)|DeprecatedPackageTitleShouldStartWithDeprecated]]
 * [[Nuspec File Should Be UTF-8 (nuspec)|NuspecFileShouldBeUtf8]]
 * [[Script Uses Custom Downloaders (script)|ScriptsDoNotUseDownloaders]]
+* [[Invalid URL (nuspec) | InvalidUrlProvided]]
 
 ## Suggestions
 * [[Nuspec Enhancements Missing (nuspec)|NuspecEnhancementsMissing]]
