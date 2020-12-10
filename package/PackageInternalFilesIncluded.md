@@ -1,4 +1,4 @@
-# Internal Packaging Files Included
+# CPMR0004 - Internal Packaging Files Included
 ## Issue
 You have repackaged an existing package that you unpacked without removing some of the packaging files from the original.
 
