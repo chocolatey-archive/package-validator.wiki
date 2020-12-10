@@ -1,4 +1,4 @@
-# Win32_Product Was Found
+# CPMR2003 - Don't Use Get-WmiObject For Finding Installed Packages (script)
 ## Issue
 In an automation script (`.ps1`/`.psm1`), you used `Win32_Product`. This can cause serious performance issues and have an adverse affect on Windows.
 
