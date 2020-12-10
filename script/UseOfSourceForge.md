@@ -1,4 +1,4 @@
-# Use of SourceForge in Automation Scripts
+# CPMR1003 - Use of SourceForge (script)
 ## Issue
 In an automation script (`.ps1`/`.psm1`), the use of sourceforge was found for downloading software. It is not recommended to use SourceForge if an alternative, official distribution location is available. Unfortunately, some software is only available on SourceForge so this is a Guideline and not a Requirement.
 
