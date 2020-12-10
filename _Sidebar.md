@@ -31,7 +31,7 @@ Always push the ***exact same*** version of the package during review! Package v
 * [[CPMR0027 - Checksum Should Be Used (script) | ChecksumShouldBeUsed]]
 * [[CPMR0028 - Scripts Do Not Download Software From FossHub (script)| ScriptsDoNotDownloadFromFossHub]]
 * [[CPMR0029 - Package Id Does Not End With .config (nuspec)| PackageIdDoesNotEndWithConfig]]
-* [[CPMR0030 - Description Valid Markdown Heading (nuspec)| DescriptionValidMarkdownHeading]]
+* [[CPMR0030 - Description Contains Invalid Markdown Heading (nuspec)| DescriptionValidMarkdownHeading]]
 * [[CPMR0031 - Invalid URL (nuspec) | InvalidUrlProvided]]
 
 ## Guidelines
