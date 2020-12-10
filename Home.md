@@ -40,7 +40,7 @@ Requirements represent the minimum quality of a package that is acceptable. When
 * [[CPMR0028 - Scripts Do Not Download Software From FossHub (script)| ScriptsDoNotDownloadFromFossHub]]
 * [[CPMR0029 - Package Id Does Not End With .config (nuspec)| PackageIdDoesNotEndWithConfig]]
 * [[CPMR0030 - Description Contains Invalid Markdown Heading (nuspec)| DescriptionValidMarkdownHeading]]
-* [[CPMR0031 - Invalid URL (nuspec) | InvalidUrlProvided]]
+* [[CPMR0031 - Invalid URL (nuspec) | InvalidUrlProvidedRequirement]]
 
 ## Guidelines
 
@@ -70,7 +70,7 @@ Guidelines are strong suggestions that improve the quality of a package version.
 * [[CPMR1022 - Deprecated Package Title Should Start With [Deprecated] (nuspec)|DeprecatedPackageTitleShouldStartWithDeprecated]]
 * [[CPMR1023 - Nuspec File Should Be UTF-8 (nuspec)|NuspecFileShouldBeUtf8]]
 * [[CPMR1024 - Script Uses Custom Downloaders (script)|ScriptsDoNotUseDownloaders]]
-* [[CPMR1025 - Invalid URL (nuspec) | InvalidUrlProvided]]
+* [[CPMR1025 - Invalid URL (nuspec) | InvalidUrlProvidedGuideline]]
 
 ## Suggestions
 Suggestions are either newly introduced items that will later become Guidelines or items that are don't carry enough weight to become a Guideline. Either way they should be considered. A package version can be approved without addressing Suggestion comments.
