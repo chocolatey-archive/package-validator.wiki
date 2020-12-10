@@ -32,7 +32,7 @@ Always push the ***exact same*** version of the package during review! Package v
 * [[CPMR0028 - Scripts Do Not Download Software From FossHub (script)| ScriptsDoNotDownloadFromFossHub]]
 * [[CPMR0029 - Package Id Does Not End With .config (nuspec)| PackageIdDoesNotEndWithConfig]]
 * [[CPMR0030 - Description Contains Invalid Markdown Heading (nuspec)| DescriptionValidMarkdownHeading]]
-* [[CPMR0031 - Invalid URL (nuspec) | InvalidUrlProvided]]
+* [[CPMR0031 - Invalid URL (nuspec) | InvalidUrlProvidedRequirement]]
 
 ## Guidelines
 * [[CPMR1001 - Description Character Count Below 30 (nuspec)|DescriptionCharacterCountMinimum]]
@@ -59,7 +59,7 @@ Always push the ***exact same*** version of the package during review! Package v
 * [[CPMR1022 - Deprecated Package Title Should Start With [Deprecated] (nuspec)|DeprecatedPackageTitleShouldStartWithDeprecated]]
 * [[CPMR1023 - Nuspec File Should Be UTF-8 (nuspec)|NuspecFileShouldBeUtf8]]
 * [[CPMR1024 - Script Uses Custom Downloaders (script)|ScriptsDoNotUseDownloaders]]
-* [[CPMR1025 - Invalid URL (nuspec) | InvalidUrlProvided]]
+* [[CPMR1025 - Invalid URL (nuspec) | InvalidUrlProvidedGuideline]]
 
 ## Suggestions
 * [[CPMR2001 - Nuspec Enhancements Missing (nuspec)|NuspecEnhancementsMissing]]
