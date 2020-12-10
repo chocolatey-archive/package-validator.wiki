@@ -4,10 +4,9 @@
 
 In the nuspec, one of the URLs provided is invalid. Usually this means that the URL does not actually go to a website.
 
-Depending on which nuspec element is being validated, failing this rule will either be a Requirement (needs to be fixed) or a Guideline (would be good if it could be fixed).
+The following URL's, if invalid, will be marked as a Requirement (needs to be fixed).
 
 * bugTrackerUrl - Requirement
-* description - Guideline
 * docsUrl - Requirement
 * iconUrl - Requirement
 * licenseUrl - Requirement
@@ -15,7 +14,6 @@ Depending on which nuspec element is being validated, failing this rule will eit
 * packageSourceUrl - Requirement
 * projectSourceUrl - Requirement
 * projectUrl - Requirement
-* releaseNotes - Guideline
 * wikiUrl - Requirement
 
 **NOTE:**
