@@ -22,7 +22,7 @@ Requirements represent the minimum quality of a package that is acceptable. When
 * [[CPMR0010 - Script Contains Choco Commands (script)|ScriptsDoNotContainChocoCommands]]
 * [[CPMR0011 - Script Imports Chocolatey Module (script)|ScriptsDoNotContainImportOfChocolateyModule]]
 * [[CPMR0012 - Script Uses Internal Variables (script)|ScriptsDoNotContainInternalVariables]]
-* [[CPMR0013- Source Control Files Are Packaged (package)|SourceControlInternalFilesIncluded]]
+* [[CPMR0013 - Source Control Files Are Packaged (package)|SourceControlInternalFilesIncluded]]
 * [[CPMR0014 - Tags Have Commas (nuspec)|TagsAreSpaceSeparated]]
 * [[CPMR0015 - Uninstall Script Named Incorrectly (script)|UninstallAutomationScriptNamedCorrectly]]
 * [[CPMR0016 - Script Contains Usage of Installation Arguments (script)|ScriptContainsUsageOfInstallationArguments]]
