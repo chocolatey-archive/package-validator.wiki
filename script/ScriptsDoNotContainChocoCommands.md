@@ -1,4 +1,4 @@
-# CPMR0010 - Scripts Contain Choco Commands
+# CPMR0010 - Script Contains Choco Commands (script)
 ## Issue
 In automation scripts (`.ps1`/`.psm1`), the package has used a chocolatey command that should not be used. Rather a dependency should be taken on a package.
 
