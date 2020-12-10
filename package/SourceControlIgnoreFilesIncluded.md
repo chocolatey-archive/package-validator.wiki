@@ -1,4 +1,4 @@
-# CPMR0025 - Stub
+# CPMR0025 - Source Control Ignore Files Are Packaged (package)
 
 **NOTE**: This page is a stub that has not yet been filled out. If you have questions about this issue, please ask in the review or reach out on [Gitter](https://gitter.im/chocolatey/chocolatey.org)
 
