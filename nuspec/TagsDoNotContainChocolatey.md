@@ -1,4 +1,4 @@
-# Tags Contain Chocolatey
+# CPMR1017 - Tags Contain Chocolatey (nuspec)
 
 ## Issue
 In the nuspec, there is a `<tag />` element that contains `chocolatey` as one of the values.
