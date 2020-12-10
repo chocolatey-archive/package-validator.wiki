@@ -1,4 +1,4 @@
-# CPMR0031 - Invalid URL Provided
+# CPMR0031 - Invalid URL (nuspec)
 
 ## Issue
 
