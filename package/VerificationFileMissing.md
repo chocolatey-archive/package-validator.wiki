@@ -1,4 +1,4 @@
-# CPMR0006 - Verification File Is Missing
+# CPMR0006 - VERIFICATION.txt file missing when binaries included (package)
 ## Issue
 In the package, you have included binaries but have not given moderators and the community a way to verify the files are legitimate.
 
