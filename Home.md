@@ -82,13 +82,13 @@ Suggestions are either newly introduced items that will later become Guidelines 
 ## Notes
 Notes typically flag things for both you and the reviewer to go over. Sometimes this is the use of things that may or may not be necessary given the constraints of what you are trying to do and/or are harder for automation to flag for other reasons. Items found in Notes might be Requirements depending on the context. A package version can be approved without addressing Note comments.
 
-* [[Binaries Included (package)|BinariesIncluded]]
-* [[Id Contains "." (nuspec)|PackageIdUsesDots]]
-* [[Chocolatey Dependency (nuspec)|ChocolateyDependency]]
-* [[Usage of WScript (script)|UsageOfWScript]]
-* [[Usage of .CreateShortcut (script)|UsageOfCreateShortcut]]
-* [[Usage of Rundll32 (script)|UsageOfRundll32]]
-* [[Usage of msiexec (script)|UsageOfMsiexec]]
-* [[notSilent tag is being used (nuspec)|notSilentTagIsBeingUsed]]
-* [[Author Does Not Match Maintainer (nuspec)|AuthorDoesNotMatchMaintainer]]
-* [[Package Id is too long, and doesn't contain dashes (nuspec)|PackageIdTooLongWithNoDashes]]
+* [[CPMR3001 - Binaries Included (package)|BinariesIncluded]]
+* [[CPMR3002 - Id Contains "." (nuspec)|PackageIdUsesDots]]
+* [[CPMR3003 - Chocolatey Dependency (nuspec)|ChocolateyDependency]]
+* [[CPMR3004 - Usage of WScript (script)|UsageOfWScript]]
+* [[CPMR3005 - Usage of .CreateShortcut (script)|UsageOfCreateShortcut]]
+* [[CPMR3006 - Usage of Rundll32 (script)|UsageOfRundll32]]
+* [[CPMR3007 - Usage of msiexec (script)|UsageOfMsiexec]]
+* [[CPMR3008 - notSilent tag is being used (nuspec)|notSilentTagIsBeingUsed]]
+* [[CPMR3009 - Author Does Not Match Maintainer (nuspec)|AuthorDoesNotMatchMaintainer]]
+* [[CPMR3010 - Package Id is too long, and doesn't contain dashes (nuspec)|PackageIdTooLongWithNoDashes]]
