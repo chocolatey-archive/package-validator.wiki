@@ -1,4 +1,4 @@
-# PackageSourceUrl Is Missing
+# CPMR1009 - PackageSourceUrl Missing (nuspec)
 ## Issue
 
 In the nuspec, a `<packageSourceUrl />` was not found to exist. This is the url to the chocolatey package repository, not the software (unless they are the same).
