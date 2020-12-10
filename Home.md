@@ -75,9 +75,9 @@ Guidelines are strong suggestions that improve the quality of a package version.
 ## Suggestions
 Suggestions are either newly introduced items that will later become Guidelines or items that are don't carry enough weight to become a Guideline. Either way they should be considered. A package version can be approved without addressing Suggestion comments.
 
-* [[Nuspec Enhancements Missing (nuspec)|NuspecEnhancementsMissing]]
-* [[Use PNG or SVG for package icons (nuspec) | UsePngOrSvgForPackageIcons]]
-* [[Don't Use Get-WmiObject For Finding Installed Packages (script)|DontUseGetWmiObjectForFindingInstalledPackages]]
+* [[CPMR2001 - Nuspec Enhancements Missing (nuspec)|NuspecEnhancementsMissing]]
+* [[CPMR2002 - Use PNG or SVG for package icons (nuspec) | UsePngOrSvgForPackageIcons]]
+* [[CPMR2003 - Don't Use Get-WmiObject For Finding Installed Packages (script)|DontUseGetWmiObjectForFindingInstalledPackages]]
 
 ## Notes
 Notes typically flag things for both you and the reviewer to go over. Sometimes this is the use of things that may or may not be necessary given the constraints of what you are trying to do and/or are harder for automation to flag for other reasons. Items found in Notes might be Requirements depending on the context. A package version can be approved without addressing Note comments.
