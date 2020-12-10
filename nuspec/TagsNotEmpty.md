@@ -1,4 +1,4 @@
-# CPMR0023 - Tags Are Missing
+# CPMR0023 - Tags Missing (nuspec)
 ## Issue
 In the nuspec, there is a `<tags />` element. It was found to be missing or empty in the package. 
 
