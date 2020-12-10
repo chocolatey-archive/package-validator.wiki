@@ -1,4 +1,4 @@
-# CPMR0007 - LicenseUrl Is Empty When Requiring License Acceptance
+# CPMR0007 - License Url Missing / License Acceptance is True (nuspec)
 ## Issue
 In the nuspec, there is a `<licenseUrl>` element. It was found to be missing or empty in the package. 
 
