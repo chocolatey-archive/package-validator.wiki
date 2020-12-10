@@ -1,4 +1,4 @@
-# CPMR0030 - Description Valid Markdown Heading
+# CPMR0030 - Description Contains Invalid Markdown Heading (nuspec)
 
 ## Issue
 
