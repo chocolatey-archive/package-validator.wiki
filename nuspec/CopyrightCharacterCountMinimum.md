@@ -1,4 +1,4 @@
-# CPMR0001 - Copyright Character Count Minimum
+# CPMR0001 - Copyright Character Count Below 4 (nuspec)
 
 ## Issue
 
