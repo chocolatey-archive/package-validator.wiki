@@ -1,4 +1,4 @@
-# CPMR0016 - Script Should Not Contain InstallArguments
+# CPMR0016 - Script Contains Usage of Installation Arguments (script)
 ## Issue
 In an automation script (`.ps1`/`.psm1`), the use of `chocolateyInstallArguments` was found.
 
