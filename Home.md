@@ -92,3 +92,4 @@ Notes typically flag things for both you and the reviewer to go over. Sometimes 
 * [[CPMR3008 - notSilent tag is being used (nuspec)|notSilentTagIsBeingUsed]]
 * [[CPMR3009 - Author Does Not Match Maintainer (nuspec)|AuthorDoesNotMatchMaintainer]]
 * [[CPMR3010 - Package Id is too long, and doesn't contain dashes (nuspec)|PackageIdTooLongWithNoDashes]]
+* [[CPMR3011 - Package Id uses underscores (nuspec)|PackageIdUsesUnderscores]]
