@@ -1,4 +1,4 @@
-# CPMR3005 - Usage of .CreateShortcut (script)
+# CPMR0064 - Usage of .CreateShortcut (script)
 
 **NOTE**: This page is a stub that has not yet been filled out. If you have questions about this issue, please ask in the review or reach out on [Gitter](https://gitter.im/chocolatey/chocolatey.org)
 
