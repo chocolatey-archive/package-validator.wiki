@@ -1,4 +1,4 @@
-# CPMR1011 - ReleaseNotes Missing (nuspec)
+# CPMR0042 - ReleaseNotes Missing (nuspec)
 ## Issue
 In the nuspec, there is a `<releaseNotes />` element. It was found to be missing or empty in the package.
 
