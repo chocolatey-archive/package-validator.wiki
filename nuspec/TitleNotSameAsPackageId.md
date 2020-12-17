@@ -1,4 +1,4 @@
-# CPMR1019 - Title Matches Id (nuspec)
+# CPMR0050 - Title Matches Id (nuspec)
 ## WARNING!
 **There was a bug where it was not taking case into account. We've fixed the bug, but you may end up here.** - https://github.com/chocolatey/package-validator/issues/86
 
