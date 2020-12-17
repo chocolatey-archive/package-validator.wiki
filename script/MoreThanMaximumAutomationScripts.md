@@ -1,4 +1,4 @@
-# CPMR1020 - More Than 3 Installation Scripts (script)
+# CPMR0051 - More Than 3 Installation Scripts (script)
 
 **NOTE**: This page is a stub that has not yet been filled out. If you have questions about this issue, please ask in the review or reach out on [Gitter](https://gitter.im/chocolatey/chocolatey.org)
 
