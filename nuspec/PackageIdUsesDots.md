@@ -1,4 +1,4 @@
-# CPMR3002 - Id Contains "." (nuspec)
+# CPMR0061 - Id Contains "." (nuspec)
 ## Issue
 
 The package id includes dots and has not been found to be an `*.install`/`*.portable` package.
