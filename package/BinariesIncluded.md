@@ -1,4 +1,4 @@
-# CPMR3001 - Binaries Included (package)
+# CPMR0060 - Binaries Included (package)
 ## Issue
 
 In the package, you have included binaries that match one of the following extensions:
