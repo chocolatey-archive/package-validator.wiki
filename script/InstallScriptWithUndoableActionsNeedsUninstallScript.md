@@ -1,4 +1,4 @@
-# CPMR1006 - Custom Action In Install With No Uninstall (script)
+# CPMR0037 - Custom Action In Install With No Uninstall (script)
 ## Issue
 In automation scripts (`.ps1`/`.psm1`), the package has used one of the below items without also including a `chocolateyUninstall.ps1` to remove any thing changed by those items.
 
