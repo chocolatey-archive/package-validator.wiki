@@ -1,4 +1,4 @@
-# CPMR3010 - Package Id is too long, and doesn't contain dashes (nuspec)
+# CPMR0069 - Package Id is too long, and doesn't contain dashes (nuspec)
 ## Issue
 The package id is longer than 20 characters but does not include dashes (`-`) to break up the words to make it readable.
 
