@@ -1,4 +1,4 @@
-# CPMR1016 - Summary Missing (nuspec)
+# CPMR0047 - Summary Missing (nuspec)
 ## Issue
 In the nuspec, there is a `<summary />` element. It was found to be missing or empty in the package. 
 
