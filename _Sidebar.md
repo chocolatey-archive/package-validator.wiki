@@ -62,9 +62,9 @@ Always push the ***exact same*** version of the package during review! Package v
 * [[CPMR0056 - Invalid URL (nuspec) | InvalidUrlProvidedGuideline]]
 
 ## Suggestions
-* [[CPMR2001 - Nuspec Enhancements Missing (nuspec)|NuspecEnhancementsMissing]]
-* [[CPMR2002 - Use PNG or SVG for package icons (nuspec) | UsePngOrSvgForPackageIcons]]
-* [[CPMR2003 - Don't Use Get-WmiObject For Finding Installed Packages (script)|DontUseGetWmiObjectForFindingInstalledPackages]]
+* [[CPMR0057 - Nuspec Enhancements Missing (nuspec)|NuspecEnhancementsMissing]]
+* [[CPMR0058 - Use PNG or SVG for package icons (nuspec) | UsePngOrSvgForPackageIcons]]
+* [[CPMR0059 - Don't Use Get-WmiObject For Finding Installed Packages (script)|DontUseGetWmiObjectForFindingInstalledPackages]]
 
 ## Notes
 * [[CPMR3001 - Binaries Included (package)|BinariesIncluded]]
