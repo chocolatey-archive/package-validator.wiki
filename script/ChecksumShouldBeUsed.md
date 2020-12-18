@@ -1,11 +1,10 @@
-# CPMR0027 - Checksum Should Be Used (script)
-
-**NOTE**: This page is a stub that has not yet been filled out. If you have questions about this issue, please ask in the review or reach out on [Gitter](https://gitter.im/chocolatey/chocolatey.org)
-
-## Issue
-In an automation script (`.ps1`/`.psm1`),
-
-## Recommended Solution
-Please update _ so that _
-
-## Reasoning
+<!doctype html>
+<html>    
+  <head>      
+    <title>Redirected</title>      
+    <meta http-equiv="refresh" content="0;url='https://docs.chocolatey.org/en-us/community-repository/moderation/package-validator/rules/cpmr0027'" />    
+  </head>    
+  <body> 
+    <p>This page has moved to <a href="https://docs.chocolatey.org/en-us/community-repository/moderation/package-validator/rules/cpmr0027">https://docs.chocolatey.org/en-us/community-repository/moderation/package-validator/rules/cpmr0027</a></p> 
+  </body>  
+</html>
