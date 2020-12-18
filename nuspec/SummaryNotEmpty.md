@@ -1,10 +1,5 @@
-# CPMR0047 - Summary Missing (nuspec)
-## Issue
-In the nuspec, there is a `<summary />` element. It was found to be missing or empty in the package. 
+# ⚠️ THIS PAGE HAS MOVED
 
-## Recommended Solution
+It can now be found here:
 
-Please update the nuspec to include a `<summary />` element that is non-empty. If your nuspec file is missing this field, you should run `choco new testpkg` and look at the output from that (ensure you have the [latest version of Chocolatey](https://chocolatey.org/packages?q=id%3Achocolatey)).
-
-## Reasoning
-The summary gives a high level explanation that is a sentence explaining what the software is.
+https://docs.chocolatey.org/en-us/community-repository/moderation/package-validator/rules/cpmr0047

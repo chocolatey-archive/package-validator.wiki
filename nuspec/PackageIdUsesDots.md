@@ -1,14 +1,5 @@
-# CPMR0061 - Id Contains "." (nuspec)
-## Issue
+# ⚠️ THIS PAGE HAS MOVED
 
-The package id includes dots and has not been found to be an `*.install`/`*.portable` package.
+It can now be found here:
 
-## Recommended Solution
-
-If this is a new package that has never been approved, moderators will review and reject the package for one that will be pushed with a new id that meets the [package naming guidelines](https://github.com/chocolatey/choco/wiki/CreatePackages#naming-your-package).
-
-If this is an already existing package, there is really nothing you can do at this time aside from deprecate the current package in favor of a newly created one. Please see [deprecating a package](https://github.com/chocolatey/choco/wiki/How-To-Deprecate-A-Chocolatey-Package) 
-
-## Reasoning
-
-Naming should be consistent for packages on the community feed so it's easy to understand.
+https://docs.chocolatey.org/en-us/community-repository/moderation/package-validator/rules/cpmr0061

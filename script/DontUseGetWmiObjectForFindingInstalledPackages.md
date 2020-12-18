@@ -1,13 +1,5 @@
-# CPMR0059 - Don't Use Get-WmiObject For Finding Installed Packages (script)
-## Issue
-In an automation script (`.ps1`/`.psm1`), you used `Win32_Product`. This can cause serious performance issues and have an adverse affect on Windows.
+# ⚠️ THIS PAGE HAS MOVED
 
-## Recommended Solution
-Instead do a registry search under Uninstaller to see if the application is installed.
+It can now be found here:
 
-## Reasoning
-"Win32_Product" forces Windows Installer to reconfigure every application installed through MSI (see Windows event log). Depending on installed applications it may take more than 30 minutes to execute a request.
-
-* http://gregramsey.net/2012/02/20/win32_product-is-evil/
-* https://sdmsoftware.com/group-policy-blog/wmi/why-win32_product-is-bad-news/
-* http://csi-windows.com/toolkit/win32product-replacement
+https://docs.chocolatey.org/en-us/community-repository/moderation/package-validator/rules/cpmr0059

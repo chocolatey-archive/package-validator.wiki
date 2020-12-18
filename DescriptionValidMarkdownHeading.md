@@ -1,26 +1,5 @@
-# CPMR0030 - Description Contains Invalid Markdown Heading (nuspec)
+# ⚠️ THIS PAGE HAS MOVED
 
-## Issue
+It can now be found here:
 
-The Description element of the package nuspec file contains invalid Markdown headings.  For example, you may have this:
-
-```
-###This is my heading
-```
-instead of:
-
-```
-### This is my heading
-```
-
-## Recommended Solution
-
-Please update the description element of the nuspec file to contain valid Markdown Headings.  More information can be found [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#headers).
-
-## Reasoning
-
-The Chocolatey Community Repository uses the Markdig Library for parsing/rendering Markdown content.  When invalid headings are used, the result looks like the following:
-
-![image](https://user-images.githubusercontent.com/1271146/71247846-7c986600-2311-11ea-9593-654e1e1c6c86.png)
-
-A prior version of the Chocolatey Community Repository did support this way for writing headings, but it is not part of the official Markdown specification, and as such, we don't want any further invalid headings making their way into the repository.
+https://docs.chocolatey.org/en-us/community-repository/moderation/package-validator/rules/cpmr0030

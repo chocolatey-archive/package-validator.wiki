@@ -1,28 +1,5 @@
-# CPMR0060 - Binaries Included (package)
-## Issue
+# ⚠️ THIS PAGE HAS MOVED
 
-In the package, you have included binaries that match one of the following extensions:
+It can now be found here:
 
-* exe
-* msi
-* msu
-* msp
-* dll
-* 7z
-* zip
-* gz
-* tar
-* rar
-* sfx
-* iso
-* dmg
-* so
-* jar
-
-## Recommended Solution
-
-Please remove the binaries or update the package with a [license file](LicenseFileMissing) and a [verification file](VerificationFileMissing).
-
-## Reasoning
-
-If you include binaries in the package, even if you are the software vendor, you need to include confirmation of the right to distribute and verification that the files are legitimate.
+https://docs.chocolatey.org/en-us/community-repository/moderation/package-validator/rules/cpmr0060

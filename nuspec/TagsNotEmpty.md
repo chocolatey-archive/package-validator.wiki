@@ -1,10 +1,5 @@
-# CPMR0023 - Tags Missing (nuspec)
-## Issue
-In the nuspec, there is a `<tags />` element. It was found to be missing or empty in the package. 
+# ⚠️ THIS PAGE HAS MOVED
 
-## Recommended Solution
+It can now be found here:
 
-Please update the nuspec to include a `<tags />` element that is non-empty. If your nuspec file is missing this field, you should run `choco new testpkg` and look at the output from that (ensure you have the [latest version of Chocolatey](https://chocolatey.org/packages?q=id%3Achocolatey)).
-
-## Reasoning
-Tags aid in categorization of packages and underlying software. Tags should be relevant to the software that is being installed. It will give folks more options when searching for particular software on the site and may turn up in results it may have not otherwise came up in.
+https://docs.chocolatey.org/en-us/community-repository/moderation/package-validator/rules/cpmr0023

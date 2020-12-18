@@ -1,10 +1,5 @@
-# CPMR0009 - ProjectUrl Missing (nuspec)
-## Issue
-In the nuspec, there is a `<projectUrl />` element. It was found to be missing or empty in the package. 
+# ⚠️ THIS PAGE HAS MOVED
 
-## Recommended Solution
+It can now be found here:
 
-Please update the nuspec to include a `<projectUrl />` element that is non-empty. If your nuspec file is missing this field, you should run `choco new testpkg` and look at the output from that (ensure you have the [latest version of Chocolatey](https://chocolatey.org/packages?q=id%3Achocolatey)).
-
-## Reasoning
-This is also known as the software site. Without this information, folks do not have anything to go on besides the package. On the community feed we want to ensure that folks have places to go for more information, the software site is a requirement.
+https://docs.chocolatey.org/en-us/community-repository/moderation/package-validator/rules/cpmr0009

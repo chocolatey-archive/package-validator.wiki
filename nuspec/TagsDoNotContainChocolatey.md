@@ -1,11 +1,5 @@
-# CPMR0048 - Tags Contain Chocolatey (nuspec)
+# ⚠️ THIS PAGE HAS MOVED
 
-## Issue
-In the nuspec, there is a `<tag />` element that contains `chocolatey` as one of the values.
+It can now be found here:
 
-## Recommended Solution
-
-Please update the nuspec to remove `chocolatey` from the list of tags.
-
-## Reasoning
-Tags are about the underlying software. If that software has little or nothing to do with Chocolatey, there is no reason to carry the `chocolatey` tag. The `chocolatey` tag is specifically for things that are about Chocolatey and its framework, not about packages that can be installed with Chocolatey. If the purpose was for packages that are Chocolatey compatible, every package on https://chocolatey.org/packages would contain `chocolatey` for a tag and thus reduce the usefulness of the tag.
+https://docs.chocolatey.org/en-us/community-repository/moderation/package-validator/rules/cpmr0048

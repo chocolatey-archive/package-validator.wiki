@@ -1,9 +1,5 @@
-# CPMR0042 - ReleaseNotes Missing (nuspec)
-## Issue
-In the nuspec, there is a `<releaseNotes />` element. It was found to be missing or empty in the package.
+# ⚠️ THIS PAGE HAS MOVED
 
-## Recommended Solution
-Please update the nuspec to include a `<releaseNotes />` element that is non-empty. If your nuspec file is missing this field, you should run `choco new testpkg` and look at the output from that as a comparison to your current package (ensure you have the [latest version of Chocolatey](https://chocolatey.org/packages?q=id%3Achocolatey)).
+It can now be found here:
 
-## Reasoning
-The release notes field gives folks a way of knowing what has changed between versions of the software (and sometimes related to packaging changes).
+https://docs.chocolatey.org/en-us/community-repository/moderation/package-validator/rules/cpmr0042

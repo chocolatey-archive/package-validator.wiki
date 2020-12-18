@@ -1,9 +1,5 @@
-# CPMR0049 - Title Missing (nuspec)
-## Issue
-In the nuspec, there is a `<title />` element. It was found to be missing or empty in the package. 
+# ⚠️ THIS PAGE HAS MOVED
 
-## Recommended Solution
-Please update the nuspec to include a `<title />` element that is non-empty. If your nuspec file is missing this field, you should run `choco new testpkg` and look at the output from that (ensure you have the [latest version of Chocolatey](https://chocolatey.org/packages?q=id%3Achocolatey)).
+It can now be found here:
 
-## Reasoning
-A title is a more description version of your package id - where your package id may be something like `jjb` - the title would be `Jenkins Job Builder`.
+https://docs.chocolatey.org/en-us/community-repository/moderation/package-validator/rules/cpmr0049

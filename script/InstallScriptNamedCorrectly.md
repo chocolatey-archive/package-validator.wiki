@@ -1,9 +1,5 @@
-# CPMR0003 - Install Script Named Incorrectly (package)
-## Issue
-Your script is named incorrectly and will need to be renamed. A script named `chocolateyInstall.ps1` was not found in your package, but another script ending in `install.ps1` was found.
+# ⚠️ THIS PAGE HAS MOVED
 
-## Recommended Solution
-The install script should be named `chocolateyInstall.ps1` and be found in the tools folder.
+It can now be found here:
 
-## Reasoning
-Chocolatey looks for a known/named script. Without it, Chocolatey can't run PowerShell automation.
+https://docs.chocolatey.org/en-us/community-repository/moderation/package-validator/rules/cpmr0003

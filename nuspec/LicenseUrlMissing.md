@@ -1,10 +1,5 @@
-# CPMR0039 - LicenseUrl Missing (nuspec)
-## Issue
-In the nuspec, there is a `<licenseUrl />` element. It was found to be missing or empty in the package. 
+# ⚠️ THIS PAGE HAS MOVED
 
-## Recommended Solution
+It can now be found here:
 
-Please update the nuspec to include a `<licenseUrl />` element that is non-empty. If your nuspec file is missing this field, you should run `choco new testpkg` and look at the output from that (ensure you have the [latest version of Chocolatey](https://chocolatey.org/packages?q=id%3Achocolatey)).
-
-## Reasoning
-It is strongly encouraged to let folks know what licensing the particular underlying software from installing the package will carry so that decisions can be made ahead of time if it fits within the parameters of what the user can use depending on the setting they are in.
+https://docs.chocolatey.org/en-us/community-repository/moderation/package-validator/rules/cpmr0039
