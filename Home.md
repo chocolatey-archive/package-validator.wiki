@@ -1,3 +1,5 @@
+# ⚠️ THIS PAGE HAS MOVED
+
 # Package Validation
 
 Here you will find a collection of more information and resources for when things fail validation. A comprehensive set of how items are reviewed is found at https://github.com/chocolatey/choco/wiki/Moderation#requirements
